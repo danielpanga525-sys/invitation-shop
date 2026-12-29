@@ -1,0 +1,5 @@
+body{--bg:#d6e9ec;--ink:#2f4f5e;--head:#b5442f;--line:#d9a24a;--btn:#b5442f;--btnink:#fffaf0;--card:#fffaf0;--cardink:#b5442f;--field:#fffdf8;--fieldink:#23404e;--chip:#fffaf0;--chipink:#2f4f5e;--round:18px;color-scheme:light;font:400 17px/1.6 "Nunito Sans",system-ui,sans-serif;--script:Lora,Georgia,serif}
+:lang(te) body{font-family:"Noto Sans Telugu","Kohinoor Telugu",sans-serif;font-size:16px;--script:"Noto Serif Telugu","Kohinoor Telugu",serif}
+h2{font-weight:500}:lang(te) h2{font-size:clamp(28px,min(5vh,8.6vw),42px);line-height:1.35}#lang{font-family:"Noto Sans Telugu","Nunito Sans",sans-serif}
+/* soft, cloud-round corners */
+#reel img{border:9px solid #fffaf0;border-radius:44px;box-shadow:0 18px 34px #2f4f5e3d}

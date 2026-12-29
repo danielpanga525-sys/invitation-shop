@@ -1,0 +1,4 @@
+body{--bg:#232848;--ink:#f6e9da;--head:#ffd79a;--line:#b98a58;--btn:#ffd79a;--btnink:#232848;--card:#30365c;--cardink:#ffe0ae;--field:#fdf7ee;--fieldink:#232848;--chip:#fff1dd;--chipink:#2f3459;--round:8px;--warn:#ffc3a8;color-scheme:dark;font:400 17px/1.6 Mulish,system-ui,sans-serif;--script:Marcellus,Georgia,serif}
+:lang(te) body{font-family:"Noto Sans Telugu","Kohinoor Telugu",sans-serif;font-size:16px;--script:"Noto Serif Telugu","Kohinoor Telugu",serif}
+:lang(te) h2{font-size:clamp(28px,min(5vh,8.6vw),42px);line-height:1.35}#lang{font-family:"Noto Sans Telugu",Mulish,sans-serif}
+#reel img{border-radius:10px;padding:8px;border:2px solid #c99544;background:#30365c}

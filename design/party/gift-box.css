@@ -1,0 +1,5 @@
+body{--bg:#f6e6da;--ink:#6d4137;--head:#a04f3f;--line:#d9b18f;--btn:#a04f3f;--btnink:#fffaf5;--card:#fffaf4;--cardink:#a04f3f;--field:#fffdfa;--fieldink:#4f2c24;--chip:#fffaf4;--chipink:#7d4a3e;--round:14px;color-scheme:light;font:400 17px/1.6 "DM Sans",system-ui,sans-serif;--script:Gloock,Georgia,serif}
+:lang(te) body{font-family:"Noto Sans Telugu","Kohinoor Telugu",sans-serif;font-size:16px;--script:"Noto Serif Telugu","Kohinoor Telugu",serif}
+:lang(te) h2{font-size:clamp(28px,min(5vh,8.6vw),42px);line-height:1.35}#lang{font-family:"Noto Sans Telugu","DM Sans",sans-serif}
+/* a print with a wide white edge, tied at the corner */
+#reel img{border:10px solid #fffaf4;border-bottom-width:34px;border-radius:6px;box-shadow:0 16px 30px #8a4a3c40}
