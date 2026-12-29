@@ -1,0 +1,36 @@
+/* Candlelit Palace: ivory paper, plum silk and candle gold */
+:root{--bg:#23091f;--ink:#4b2742;--head:#5a1c4c;--soft:#8a6c80;--line:#b58a4c;--rule:#d9c3a4;--btn:#5a1c4c;--btnink:#fdf3e4;--field:#fffaf2;--fieldink:#3c1833;--chip:#fbf1e3;--chipink:#4a1740;--round:3px;--warn:#a02c22;--day:#5a1c4c;--dayink:#fdf3e4;--page:linear-gradient(#fbf3e8,#f4e6d6)}
+body{color-scheme:light;font:400 18px/1.55 Forum,Georgia,serif;--script:Forum,Georgia,serif}:lang(te) body{font:400 16px/1.7 "Noto Serif Telugu","Kohinoor Telugu",serif;--script:"Noto Serif Telugu","Kohinoor Telugu",serif}
+h2{font-size:clamp(36px,10.4vw,46px);line-height:1.1}:lang(te) h2{font-size:clamp(28px,8vw,36px);line-height:1.4}
+#scene{background:#1d0a18}
+#scene .hall{bottom:0;left:50%;height:79%;width:auto;transform-origin:50% 41%;-webkit-mask-image:linear-gradient(transparent,#000 30%);mask-image:linear-gradient(transparent,#000 30%)}
+#scene .pair{left:calc(50% - .4%);bottom:3.1%;height:64.5%;width:auto;transform-origin:50% 28%}
+.foot{left:50%;bottom:3.2%;width:62%;height:6%;background:radial-gradient(ellipse at 50% 40%,#1c0714c0,#1c071400 70%)}
+.dusk{inset:0;background:linear-gradient(#1d0a18 4%,#2a0d24d9 26%,#2a0d2400 46%),linear-gradient(0deg,#1d0a18cc,#1d0a1800 22%)}
+.title{top:9.5%;color:#fbe9cf}.title .l0,.title .l4{font-size:17px;color:#ecd2ac}.title .l1,.title .l3{font-size:min(13.5vw,7.6vh,58px);line-height:1.08;color:#ffe6b8}.title .l2{font:400 34px/1 "Imperial Script",cursive;color:#e6b86e;margin:0 0 -2px}.title .l0{margin-bottom:10px}.title .l4{margin-top:8px}
+:lang(te) .title .l1,:lang(te) .title .l3{font-size:min(10.5vw,6vh,44px);line-height:1.35}:lang(te) .title .l0,:lang(te) .title .l4{font-size:15px}
+#scene .cover{inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%;transform-origin:55% 40%}.dim{inset:0;background:radial-gradient(ellipse 75% 60% at 50% 45%,#2a0d2430,#1d0a18b0)}
+.card{left:50%;top:9.5%;width:min(74%,320px);height:66%;margin-left:max(-37%,-160px);transform-origin:50% 0;border-radius:50% 50% 4px 4px/27% 27% 4px 4px;background:radial-gradient(ellipse 90% 60% at 35% 20%,#fffaf0,#f6e8d3 75%,#ecd8bd);box-shadow:0 1px 0 #fff inset,0 0 0 1px #d8bd92,0 30px 60px -10px #12030ed0,0 6px 14px #12030e80;color:#5a1c4c;text-align:center}
+.card::before{content:"";position:absolute;inset:11px;border:1px solid #b58a4c;border-radius:inherit}
+.card .in{position:absolute;inset:23% 9% 0;display:flex;flex-direction:column;align-items:center}.card .a{font-size:18px;line-height:1.3;max-width:10em}.card .b{margin-top:8%!important;font:400 min(17.5vw,9vh,74px)/.92 "Imperial Script",cursive;color:#6b1f59}.card .b span{display:block}.card .t{position:absolute;left:0;right:0;bottom:22%;font-size:16px;color:#7b5870}
+:lang(te) .card .b{font:500 min(10.5vw,5.6vh,42px)/1.35 "Noto Serif Telugu",serif}:lang(te) .card .a,:lang(te) .card .t{font-size:14.5px}
+#scene .seal{left:50%;top:74.5%;width:min(29vw,15.5vh,122px);height:auto;filter:drop-shadow(0 9px 9px #12030e90)}
+#scene .fl,#scene .fr{bottom:-4%;height:30%;width:auto;filter:drop-shadow(0 10px 12px #12030e90)}#scene .fl{left:-22%;transform-origin:50% 100%}#scene .fr{right:-22%;transform-origin:50% 100%}
+#next{background:#fbe6bd;color:#4a1740}
+/* date in the dark, then by candlelight */
+#date{justify-content:flex-start;padding-top:12vh;color:#fbe9cf;--page:#14060f}#date h2{color:#ffe6b8}.room{position:absolute!important;inset:0;opacity:1!important;translate:none!important;background:linear-gradient(#2a0d2466,#2a0d2400 34%,#23091f00 34%,#23091fd9 52%,#23091f 72%),url(candles.webp) 42% -5vh/auto 80% no-repeat #23091f}.room.dark{filter:brightness(.17) saturate(.6)}.room.lit{transition:none!important}
+.mo #date .room{transition:none}.bigday{margin-top:auto;color:#ffe6b8;outline-offset:8px}.bigday .d{font-size:min(31vw,17vh,136px);line-height:.86}.bigday .wk,.bigday .yr{font-size:22px}.bigday .mo{font-size:32px;line-height:1.25}
+.bigday i{opacity:0;filter:blur(9px);transition:opacity .9s,filter 1s;transition-delay:calc(1s + var(--n)*60ms)}.lighted .bigday i{opacity:1;filter:none}.bigday .mo i{transition-delay:calc(1.3s + var(--n)*55ms)}
+#date:not(.lighted) .bigday{pointer-events:none}#when{font-size:18px}:lang(te) #when{font-size:16px}#date .btn{background:#fbe6bd;color:#4a1740}
+.lighted [data-k=dateHow]{opacity:0!important}
+/* paper pages with the flowers and candles standing at the foot */
+.leaf{position:absolute!important;opacity:1!important;translate:none!important;pointer-events:none;bottom:-14px;width:min(47%,190px);aspect-ratio:520/550;background:url(flowers.webp) 50%/contain no-repeat;filter:drop-shadow(0 8px 10px #4b1a3f40);transform-origin:50% 100%}.leaf.l{left:-17%}.leaf.r{right:-17%;transform:scaleX(-1)}
+.mo .leaf{scale:.6;transition:scale 1.3s .5s cubic-bezier(.2,.9,.3,1)!important}.mo .in .leaf{scale:1}
+#moments,#place{padding-bottom:max(17vh,130px)}#count{padding-bottom:9vh}footer{padding-bottom:16px}
+#moments{padding-inline:0}#reel{padding:14px 13% 8px;perspective:none}#reel figure{padding:0 6px}#reel img{aspect-ratio:3/4.2;max-width:calc(56vh*.71);border-radius:50% 50% 3px 3px/30% 30% 3px 3px;box-shadow:0 0 0 6px #fdf6ea,0 0 0 7px #b58a4c,0 24px 36px -14px #4b1a3f70}#turn{margin-top:14px}#turn .btn{border-radius:50%}
+#events{--page:radial-gradient(ellipse 90% 50% at 50% 20%,#4d1a43,#2c0e27 70%);color:#f3dcc0}#events h2{color:#ffe6b8}
+#list{display:grid;gap:14px;max-width:340px}#list li{padding:18px 18px 18px 96px;border-radius:4px;background:linear-gradient(120deg,#fffaf0,#f3e3cc);color:#4b2742;box-shadow:0 14px 24px -12px #0009}#list li:last-child{padding-bottom:18px}#list h3{color:#5a1c4c;font-size:25px}:lang(te) #list h3{font-size:20px}#list p{font-size:16.5px;line-height:1.4}:lang(te) #list p{font-size:14.5px;line-height:1.55}
+#list li::before,#list li:nth-child(even)::before{content:attr(data-day);left:16px;top:50%;width:62px;height:62px;margin-top:-31px;display:grid;place-items:center;border-radius:50%;font-size:29px;line-height:1;color:#fdf3e4;background:radial-gradient(circle at 38% 30%,#7d2f6c,#511745 70%);box-shadow:0 0 0 3px #f8ecd9,0 0 0 4px #b58a4c}
+.arch{width:min(66vw,250px);aspect-ratio:3/3.6;border-radius:50% 50% 3px 3px/42% 42% 3px 3px;background:url(cover.webp) 60% 100%/118% auto;box-shadow:0 0 0 6px #fdf6ea,0 0 0 7px #b58a4c,0 24px 36px -14px #4b1a3f70;margin-bottom:14px}
+#place{padding-block:10vh}footer p{font:400 40px/1.05 "Imperial Script",cursive}:lang(te) footer p{font:400 20px/1.5 "Noto Serif Telugu",serif}
+@media(max-height:700px){.title{top:5.5%}}.bigday .wk{text-shadow:0 1px 10px #23091f,0 0 4px #23091f}

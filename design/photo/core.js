@@ -1,0 +1,22 @@
+/* Shared by the photo designs: real photographs in layers, moved by the browser. No 3D engine is needed. */
+let lang='en';try{if(localStorage.getItem('invite-lang')=='te')lang='te'}catch{}if(new URLSearchParams(location.search).has('te'))lang='te';
+const WORDS={en:EVENT.en.names,te:EVENT.te.names},Q=new URLSearchParams(location.search),PI=Math.PI,$=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,stage=$('s'),cv=$('c');
+const LOW=Q.has('low')||(navigator.deviceMemory||8)<=4||(navigator.hardwareConcurrency||8)<=4,cl=t=>Math.min(1,Math.max(0,t)),ss=t=>{t=cl(t);return t*t*(3-2*t)},mix=(a,b,t)=>a+(b-a)*t,seg=(a,b)=>cl((f-a)/(b-a));
+const wedding=/wedding/.test(CLIENT.en.occasion)&&!/anniversary/.test(CLIENT.en.occasion),INVITE={en:wedding?['Wedding','Invitation']:['You are','invited'],te:wedding?['వివాహ','ఆహ్వానం']:['మీకు మా','ఆహ్వానం']};
+let f=1,playing=false,last=0,clock=0,near=0,nearTo=0,ready=false;const fps=24;
+const el=(tag,cls,to,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;to&&to.append(e);return e};
+const sceneEl=el('div','',null);sceneEl.id='scene';sceneEl.setAttribute('aria-hidden','true');stage.insertBefore(sceneEl,cv);
+/* words split into letters, so each can come into focus by itself. Telugu is split into words, so no letter ever breaks. */
+const letters=(e,s)=>{e.textContent='';const out=[];let i=0;s.split(' ').forEach((w,k)=>{if(k)e.append(' ');const b=el('span','w',e);for(const c of lang=='te'?[w]:[...w]){const q=el('i','',b);q.textContent=c;q.style.setProperty('--n',i++);out.push(q)}});return out};
+/* a line comes into focus between two moments of the opening */
+const focusIn=(L,a,b)=>{const n=L.length,d=(b-a)*.45;L.forEach((q,i)=>{const t=ss((f-a-(b-a-d)*(n>1?i/(n-1):0))/d);if(q._t===t)return;q._t=t;q.style.opacity=t;q.style.filter=t<1?`blur(${((1-t)*9).toFixed(1)}px)`:'none';q.style.transform=t<1?`translateY(${((1-t)*10).toFixed(1)}px)`:'none'})};
+const heads=()=>document.querySelectorAll('#walk h2').forEach(h=>{if(h.textContent)letters(h,h.textContent)});
+/* the month, with the day ringed */
+const month=()=>{const box=$('cal')||(()=>{const c=el('div');c.id='cal';$('clock').before(c);return c})(),[y,m,d]=CLIENT.start.slice(0,10).split('-').map(Number),loc=lang=='te'?'te-IN-u-nu-latn':'en-GB',fm=(o,x)=>new Intl.DateTimeFormat(loc,{timeZone:'UTC',...o}).format(x),u=(a)=>new Date(Date.UTC(y,m-1,a));
+ box.innerHTML='';el('p','m',box).textContent=fm({month:'long',year:'numeric'},u(1));const g=el('div','g',box);for(let i=0;i<7;i++)el('span','',g).textContent=fm({weekday:lang=='te'?'narrow':'narrow'},new Date(Date.UTC(2023,0,1+i)));
+ for(let i=0;i<u(1).getUTCDay();i++)el('b','',g);const n=new Date(Date.UTC(y,m,0)).getUTCDate();for(let i=1;i<=n;i++){const b=el('b',i==d?'day':'',g);b.textContent=i}};
+const eventDays=()=>document.querySelectorAll('#list li').forEach((li,i)=>{const p=li.querySelectorAll('p');li.dataset.day=(p[0].textContent.match(/\d+/)||[''])[0];li.dataset.n=String(i+1).padStart(2,'0')});
+/* small bright things floating in the air: gold dust or soft petals */
+const air=(kind,n)=>{const x=cv.getContext('2d'),P=Array.from({length:n},()=>({x:Math.random(),y:Math.random(),s:.4+Math.random()*.9,v:.012+Math.random()*.03,a:Math.random()*7,w:.4+Math.random()}));let W=1,H=1;
+ const S=document.createElement('canvas');S.width=S.height=64;const g=S.getContext('2d');if(kind=='dust'){const r=g.createRadialGradient(32,32,0,32,32,30);r.addColorStop(0,'#fff3cf');r.addColorStop(.25,'#ffd98acc');r.addColorStop(1,'#ffc86000');g.fillStyle=r;g.fillRect(0,0,64,64)}else{const r=g.createLinearGradient(14,8,48,58);r.addColorStop(0,'#fff');r.addColorStop(1,'#a9a9a6');g.fillStyle=r;g.beginPath();g.moveTo(32,60);g.bezierCurveTo(2,44,8,8,28,5);g.quadraticCurveTo(33,12,38,5);g.bezierCurveTo(58,10,60,44,32,60);g.fill()}
+ return{size(){const d=Math.min(devicePixelRatio||1,LOW?1:1.5);W=cv.width=stage.clientWidth*d;H=cv.height=stage.clientHeight*d},draw(t,al){x.clearRect(0,0,W,H);if(al<.01)return;for(const p of P){const y=kind=='dust'?1.05-((p.y+t*p.v)%1.1):((p.y+t*p.v*1.7)%1.15)-.08,X=(p.x+.05*Math.sin(t*p.w*.7+p.a))*W,Y=y*H;x.save();x.translate(X,Y);if(kind=='dust'){x.globalAlpha=al*(.35+.45*Math.sin(t*1.6*p.w+p.a)**2);const s=W*.022*p.s;x.drawImage(S,-s/2,-s/2,s,s)}else{x.globalAlpha=al*.8;x.rotate(p.a+t*p.w*.6);x.scale(1,.35+.65*Math.abs(Math.sin(t*p.w+p.a)));const s=W*.052*p.s;x.drawImage(S,-s/2,-s/2,s,s)}x.restore()}}}};
