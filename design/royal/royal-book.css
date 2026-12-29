@@ -1,0 +1,7 @@
+body{--bg:#f2e6cf;--ink:#4a1a22;--head:#7c1c2e;--line:#bd8f45;--btn:#7c1c2e;--btnink:#fdf1da;--card:#fffaf0;--cardink:#7c1c2e;--field:#fffdf6;--fieldink:#3d141b;--chip:#fdf4e2;--chipink:#5a1a26;--round:3px;color-scheme:light;font:400 18px/1.5 "IM Fell Double Pica",Georgia,serif;--script:"IM Fell Double Pica",Georgia,serif}
+:lang(te) body{font-family:"Tiro Telugu","Kohinoor Telugu",serif;font-size:17px;--script:Suranna,"Tiro Telugu",serif}
+section{padding-inline:58px}#bloom{width:calc(100% + 116px);margin:0 -58px}h2{margin-inline:-14px}:lang(te) h2{font-size:clamp(31px,min(5.6vh,9.6vw),44px)}
+#clock{width:calc(100% + 16px)}#list li{padding-left:60px}#list li::before,#list li:nth-child(even)::before{left:-4px}#list li:not(:last-child)::after{left:20px}
+#lang{font-family:"Tiro Telugu","IM Fell Double Pica",serif}
+/* mounted on a cream album page with gold corners */
+#reel img{border-radius:3px;padding:17px;border:1px solid #bd8f45;background:conic-gradient(from 0deg at 50% 50%,#0000 0 100%),linear-gradient(135deg,#bd8f45 34px,#0000 34.6px),linear-gradient(225deg,#bd8f45 34px,#0000 34.6px),linear-gradient(45deg,#bd8f45 34px,#0000 34.6px),linear-gradient(315deg,#bd8f45 34px,#0000 34.6px),#fffaf0;box-shadow:0 2px 0 #e0cfab,0 18px 32px #4a1a2247}

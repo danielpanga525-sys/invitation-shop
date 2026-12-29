@@ -1,0 +1,7 @@
+body{--bg:#070d24;--ink:#e6eaf8;--head:#f0d08c;--line:#8f8a86;--btn:#efd08e;--btnink:#0b1535;--card:#111d47;--cardink:#f3dcab;--field:#f3f5fd;--fieldink:#0b1535;--chip:#e9edfb;--chipink:#101b42;--round:26px;--warn:#ffc9a8;color-scheme:dark;font:300 17px/1.6 Spectral,Georgia,serif;--script:Italiana,Georgia,serif}
+:lang(te) body{font-family:"Noto Serif Telugu","Kohinoor Telugu",serif;font-weight:400;font-size:16px;--script:"Noto Serif Telugu","Kohinoor Telugu",serif}
+:lang(te) h2{font-size:clamp(28px,min(5vh,8.6vw),42px)}h3,#list h3{font-family:var(--script)}
+#clock div,input:not([type=radio]),textarea,.pick label{border-radius:12px}
+#lang{font-family:"Noto Serif Telugu",Spectral,serif}
+/* a moonlit arch */
+#reel img{border-radius:999px 999px 26px 26px;padding:9px;border:1.5px solid #f0d08c;background:#0d1738;box-shadow:0 0 34px #8fa4ff55,0 20px 38px #0009}
