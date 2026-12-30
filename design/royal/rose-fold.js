@@ -49,3 +49,5 @@ function pose(){const c=clock,n=ss(near),t=span(4,34),d=ss(span(26,58)),a=ss(spa
  const W=mix(1.90,2.04,ss(span(20,120))),{H,go}=travel(W),live=(1-n)*(.4+.6*ss(span(80,130)));way.at(-go,H);follow(-go);ros.visible=go<5;deco.visible=go<6.4;const g=f<2?(c%4.2)/1.6:((c+2)%6)/2;f<2?sweep(g,-.7,.7,CY,.75,1.2):sweep(n>.4?2:g,-.7,.7,CY,.3,1.4);
  cam.position.set(live*(sx*.55+.24*Math.sin(c*.45)),live*(-sy*.32+.12*Math.sin(c*.37+1))-go,W/.30);cam.lookAt(0,-go,0);tapHint()}
 const GALLERY='book';
+lettering(heartN,'write',86,138);
+const TEXT='write';

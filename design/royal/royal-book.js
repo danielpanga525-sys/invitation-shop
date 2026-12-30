@@ -82,3 +82,5 @@ function pose(){const c=clock,n=ss(near),k=ss(span(2,14)),o=ss(span(12,66)),A=o*
  const g=f<2?(c%4.2)/1.6:((c+2)%6)/2;f<2?sweep(g,-.8,.8,.1,.7,1.3):sweep(n>.4?2:g,-.7,.7,.35,.2,1.2);
  cam.position.set(live*(sx*.75+.42*Math.sin(c*.42)),live*(-sy*.30+.14*Math.sin(c*.37+1))-go+.10*B*(1-n),W/.30);cam.lookAt(0,-go+.10*B*(1-n),-.9*B*(1-n));tapHint()}
 const GALLERY='book';
+lettering(namesN,'rise',76,138);
+const TEXT='rise';

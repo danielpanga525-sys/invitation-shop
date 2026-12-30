@@ -1,0 +1,15 @@
+/* headings that move as each page arrives; the kind is set by TEXT in the design */
+.wd,.lt{display:inline-block}.wd{white-space:nowrap}
+.mo #walk section:not(#names)>h2,.mo #walk #place:not(#names)>h3{opacity:1;translate:none}
+.mo .lt{transition-delay:calc(.12s + var(--n)*42ms)}.mo #place h3 .lt{transition-delay:calc(.5s + var(--n)*30ms)}.mo #list h3 .lt{transition-delay:calc(.45s + var(--n)*34ms)}
+.mo #list li:nth-child(2) h3 .lt{transition-delay:calc(.68s + var(--n)*34ms)}.mo #list li:nth-child(n+3) h3 .lt{transition-delay:calc(.9s + var(--n)*34ms)}
+:lang(te) .mo h2 .lt{transition-delay:calc(.12s + var(--n)*210ms)}
+[data-text=pop] .mo .lt{opacity:0;scale:.15;transition-property:opacity,scale;transition-duration:.35s,.65s;transition-timing-function:ease,cubic-bezier(.3,1.7,.5,1)}[data-text=pop] .mo .in .lt{opacity:1;scale:1}
+[data-text=rise] .mo .lt{opacity:0;translate:0 .7em;transition-property:opacity,translate;transition-duration:.6s,.8s;transition-timing-function:ease,cubic-bezier(.2,.8,.25,1)}[data-text=rise] .mo .in .lt{opacity:1;translate:none}
+[data-text=spark] .mo .lt{opacity:0;filter:brightness(2.4) drop-shadow(0 0 .25em currentColor);transition-property:opacity,filter;transition-duration:.35s,1.3s}[data-text=spark] .mo .in .lt{opacity:1;filter:none}
+[data-text=flip] .mo .lt{opacity:0;transform:perspective(8em) rotateY(-95deg);transition-property:opacity,transform;transition-duration:.2s,.8s;transition-timing-function:ease,cubic-bezier(.2,.8,.3,1.15)}[data-text=flip] .mo .in .lt{opacity:1;transform:none}
+[data-text=write] :is(#walk h2,#place h3,#list h3){padding:.3em .45em;margin:-.3em -.45em}
+[data-text=write] .mo :is(#walk h2,#place h3,#list h3){-webkit-mask:linear-gradient(90deg,#000 44%,#0000 56%) 100% 0/230% 100% no-repeat;mask:linear-gradient(90deg,#000 44%,#0000 56%) 100% 0/230% 100% no-repeat;transition:-webkit-mask-position 1.7s .15s cubic-bezier(.4,.1,.4,1),mask-position 1.7s .15s cubic-bezier(.4,.1,.4,1)!important}
+[data-text=write] .mo :is(#place h3,#list h3){transition-delay:.55s!important}[data-text=write] .mo #list li:nth-child(n+2) h3{transition-delay:.8s!important}
+[data-text=write] .mo .in :is(h2,h3):is(#walk h2,#place h3,#list h3){-webkit-mask-position:0 0;mask-position:0 0}
+[data-text=write]:has(#bloom) #walk #count h2{margin-inline:calc(-.45em - 20px)}

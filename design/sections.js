@@ -13,6 +13,7 @@ function speak(){const w=EVENT[lang];document.documentElement.lang=lang;document
  for(const k of['prev','fwd','less','more'])$(k).setAttribute('aria-label',w[k]);reel.setAttribute('aria-label',w.photoTitle);
  document.querySelectorAll('#clock span').forEach((e,i)=>e.textContent=w.units[i]);reel.querySelectorAll('img').forEach((e,i)=>e.alt=EVENT.photos[i][lang=='en'?1:2]);
  $('list').replaceChildren(...w.events.map(([t,...rest])=>{const li=document.createElement('li'),h=document.createElement('h3');h.textContent=t;li.append(h,...rest.map(r=>{const p=document.createElement('p');p.textContent=r;return p}));return li}));
+ if(typeof headText=='function')headText();   /* moving headings */
  reply();if(own)own.words();if(ready){plate();writeNames();pose()}}
 $('lang').onclick=()=>{lang=lang=='te'?'en':'te';try{localStorage.setItem('invite-lang',lang)}catch{}speak()};
 

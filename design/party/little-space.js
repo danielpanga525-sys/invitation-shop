@@ -60,6 +60,8 @@ function pose(){const c=clock,ig=ss(span(3,12)),l=Math.pow(cl((f-18)/40),2.1),re
  for(let i=0;i<TN;i++){if(f<76||re<.05){trail.setMatrixAt(i,at4(V(0,0,0),0));continue}const b=a+.09+i*.032,q=orbit(b);trail.setMatrixAt(i,at4(q.clone().add(V(.012*Math.sin(i*7+c*3),.012*Math.cos(i*5),-.02)),Math.min(1,orb*22/(i+1))*(.115*(1-i/TN)+.008)*re))}trail.instanceMatrix.needsUpdate=true;trM.color.set('#ffae5c').multiplyScalar(.55);
  PL.forEach((p,i)=>{const k=ss(span(34+i*7,80+i*8));p.G.position.copy(p.p).multiplyScalar(mix(1.9,1,k));p.G.scale.setScalar(p.r*mix(.25,1,k));p.b.rotation.y=c*(.10+.03*i)+i});
  if(NUMB){const e=swing(span(66,104),1.1);NUMB.visible=f>66;NUMB.scale.setScalar(Math.max(.001,e));NUMB.position.set(0,.98+.02*Math.sin(c*.9),-.05);NUMB.rotation.set(.05*Math.sin(c*.7),.30*Math.sin(c*.5)+(1-e)*2,0)}
- namesN.m.opacity=ss(span(92,132));nm1.visible=f>91;nm1.position.y=-.10-.05*(1-ss(span(92,136)));
+ namesN.m.opacity=ss(span(92,99));nm1.visible=f>91;nm1.position.y=-.10-.05*(1-ss(span(92,136)));
  const{go}=shot(way,mix(1.84,2.02,ss(span(10,90))),{sun:[-3.4,3.0,4.2]});SET.visible=go<4.3;glint.intensity=0}
 const GALLERY='peek';
+lettering(namesN,'spark',92,148);
+const TEXT='spark';

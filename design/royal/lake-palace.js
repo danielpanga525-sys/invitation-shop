@@ -89,7 +89,7 @@ const fl=[];const way=makeWay(3.3,wayM,(g,len)=>{const F=flora(night(),g);for(co
 const DATE_KIND=S=>moonDate(S);
 let rn=0;
 function pose(){const c=clock,n=ss(near),o=ss(span(4,46)),li=span(24,104);skyU.t.value=c;skyU.open.value=o;MOON.uniforms.gl.value=mix(.55,1.18,o);light(li*1.0);lamps.forEach(l=>l.intensity=l.userData.k*1.15*ss(li*1.3));glowM.opacity=1;
- namesN.m.opacity=ss(span(78,128));nm1.position.y=.56-.05*(1-ss(span(78,128)));nm1.visible=f>76;
+ namesN.m.opacity=ss(span(78,85));nm1.position.y=.56-.05*(1-ss(span(78,128)));nm1.visible=f>76;
  {const m=new T.Matrix4,t=Math.max(0,(f-60)/fps)+(f>=END?0:0);rise+=f>60&&!calm?Math.min(.05,Math.max(0,c-rc0)):0;rc0=c;if(f<60)rise=0;if(calm&&f>60)rise=30;lanP.forEach(([x,s,v,a,y0,z],i)=>{const q=(rise*v-(LN-i)/LN*3.4+3.4),w=((rise*v+y0)%3.4),on=rise*v+y0>=3.4||rise>0&&w<rise*v,y=WL+.10+w,k=on?s*ss(w*4)*(1-ss((w-2.9)/.5)):0;m.makeScale(k,k,k);const side=x<0?-1:1,X=x*(1+.0)+.05*Math.sin(c*.5+a);m.setPosition(Math.abs(X)<.62?side*(.62+Math.abs(X)*.5):X,y,z);lanI.setMatrixAt(i,m)});lanI.instanceMatrix.needsUpdate=true}
  boat.position.set(-.62+.18*Math.sin(c*.10+.4),WL-.30+.004*Math.sin(c*1.3),-.85);boat.rotation.z=.018*Math.sin(c*1.1);hang.forEach((h,i)=>h.rotation.z=.03*Math.sin(c*.9+i*2));
  const W=mix(1.72,2.0,ss(span(6,120))),{H,go}=travel(W),tall=cl((H/W-1.7)/.4),mk=mix(.56,1,Math.max(tall,1-o)),my=mix(1.45,Math.min(1.87,H/2-.30*mk-.08),o)*(1),live=(1-n)*(.4+.6*ss(span(60,130)));moon.position.y=my;moon.scale.setScalar(mk);skyU.m.value.y=my;veil.position.y=my-.04;nm1.position.y-=.10*(1-tall);way.at(-go,H);follow(-go,[-2.2,3.2,5.2]);const up0=.22*(1-ss(span(6,110)));
@@ -98,3 +98,5 @@ function pose(){const c=clock,n=ss(near),o=ss(span(4,46)),li=span(24,104);skyU.t
  if(on&&(rn++%2==0||f<END)){front.visible=lanI.visible=lake.visible=boat.visible=nm1.visible=way.G.visible=false;const tm=R.toneMapping,wv=way.G.visible;R.toneMapping=T.NoToneMapping;const su=R.shadowMap.autoUpdate;R.shadowMap.autoUpdate=false;R.setRenderTarget(RT);R.render(scene,rc);R.setRenderTarget(null);R.shadowMap.autoUpdate=su;R.toneMapping=tm;front.visible=lanI.visible=lake.visible=boat.visible=true;nm1.visible=f>76;way.at(-go,H)}tapHint()}
 let rise=0,rc0=0;
 const GALLERY='wide';
+lettering(namesN,'spark',80,148);
+const TEXT='spark';

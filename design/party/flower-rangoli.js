@@ -53,6 +53,8 @@ const DATE_KIND=S=>{const G=new T.Group;S.add(G);const st=phy({map:wayT,roughnes
 function pose(){const c=clock,up=ss(span(4,66)),n=ss(near),lit=i=>ss((f-82-i*4)/7);lay();
  DP.forEach((d,i)=>{const k=lit(i),w=.92+.08*Math.sin(c*9+i*2.3);d.f.visible=k>.01;d.f.scale.set(k,k*(1+.14*Math.sin(c*10+i*1.7)),k);d.f.rotation.z=.07*Math.sin(c*6+i*2);d.h.lit(.48*k*w);d.g.lit(.16*k*w)});const all=ss(span(84,118));PT.forEach((l,i)=>l.intensity=2.6*all*(.94+.06*Math.sin(c*8+i*2)));key.intensity=mix(mix(2.5,1.75,all),2.2,n);
  KT.rotation.set(.88+.02*Math.sin(c*.5),.06*Math.sin(c*.4),0,'XYZ');SET.position.y=-1.28*(1-up);
- namesN.m.opacity=ss(span(94,130));nm1.visible=f>93;
+ namesN.m.opacity=ss(span(94,101));nm1.visible=f>93;
  const{go}=shot(way,mix(1.72,2.02,up),{sun:[-2.6,3.4,5.2],live:.8});SET.visible=go<4.3;SET.scale.setScalar(1);sweep(f<2?(c%5)/1.8:9,-.6,.6,.30,.8,1.2)}
 const GALLERY='peek';
+lettering(namesN,'pop',93,148);
+const TEXT='pop';

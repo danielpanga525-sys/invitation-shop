@@ -81,6 +81,8 @@ function pose(){const c=clock,W0=i=>ss((f-8-i*7)/6),all=ss(span(8,66)),fairy=ss(
  PM.forEach((p,i)=>p.rotation.set(.03*Math.sin(c*.8+i),0,.035*Math.sin(c*.6+i*2)));
  LA.forEach(l=>{const t=(f>=84?(f-84)/fps+(f>=END?c-lc:0):-1)-l.d*.5,u=t<0?-1:(t*l.v)%3.4;l.g.visible=u>=0;if(u<0)return;const k=l.s*ss(u*3)*(1-ss((u-2.9)/.5));l.g.scale.setScalar(Math.max(.001,k));l.g.position.set(l.x+.05*Math.sin(c*.5+l.d),-.85+u,l.z);l.g.rotation.z=.06*Math.sin(c*.8+l.d)});if(f<END)lc=c;
  H.scale.setScalar(mix(1.16,1.02,up));SET.position.y=.72*(1-up);H.rotation.y=mix(-.62,-.42,up)+.05*Math.sin(c*.3);
- namesN.m.opacity=ss(span(80,120));nm1.visible=f>79;nm1.position.y=1.02-.06*(1-ss(span(80,124)));
+ namesN.m.opacity=ss(span(80,87));nm1.visible=f>79;nm1.position.y=1.02-.06*(1-ss(span(80,124)));
  const{go}=shot(way,mix(1.86,2.02,up),{sun:[-3.4,4.0,4.4]});SET.visible=go<4.3;glint.intensity=0}
 const GALLERY='wide';
+lettering(namesN,'spark',80,138);
+const TEXT='spark';

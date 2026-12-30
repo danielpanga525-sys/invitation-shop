@@ -54,6 +54,8 @@ function pose(){const c=clock,wig=f<2?Math.max(0,Math.sin(c*1.6))**14:0,sh=span(
  BAL.forEach((b,i)=>{const t=cl((f-19-b.d*.75)/44),e=1-Math.pow(1-t,2.6),y0=-1.05,k=mix(.45,1,ss(t*2)),x=mix(0,b.x,ss(t*1.15)),y=mix(y0,b.y,e),z=mix(-.1,b.z,ss(t*1.4)),d=t>0?1:0;b.o.visible=t>0;b.o.scale.setScalar(b.r*k);b.o.position.set(x+.022*Math.sin(c*.8+b.p)*d,y+.028*Math.sin(c*1.05+b.p*2)*d,z);b.o.rotation.set(0,b.p,(-x*.16+.05*Math.sin(c*.7+b.p)));
   tmpA.copy(b.o.position);tmpA.y-=b.r*k*1.33;tmpB.set(-.02+b.x*.15,-.98,-.16);STR.set(i,t>0?tmpA:tmpB,tmpB,-b.x*.18*e,.008)});
  if(NUMB){const t=cl((f-34)/50),e=swing(t,.9);NUMB.visible=t>0;const y=mix(-1.0,1.22,e);NUMB.position.set(.015*Math.sin(c*.9),y+.02*Math.sin(c*1.1),mix(-.1,-.02,t));NUMB.scale.setScalar(mix(.35,1,ss(t*1.6)));NUMB.rotation.set(0,.24*Math.sin(c*.55)+(1-e)*3,.03*Math.sin(c*.8));tmpA.copy(NUMB.position);tmpA.y-=.40;STR.set(BAL.length,t>0?tmpA:tmpB,tmpB,.03,.0)}else STR.set(BAL.length,tmpB,tmpB);
- namesN.m.opacity=ss(span(74,112));nm1.visible=f>73;nm1.position.y=.10+.06*(ss(span(74,120))-1);burst(f<18?0:f<END?(f-18)/fps:9);
+ namesN.m.opacity=ss(span(74,81));nm1.visible=f>73;nm1.position.y=.10+.06*(ss(span(74,120))-1);burst(f<18?0:f<END?(f-18)/fps:9);
  const{go}=shot(way,mix(1.86,2.02,ss(span(8,90))),{sun:[-3.0,3.4,5.6]});SET.visible=go<4.3;sweep(((c+2)%7)/2.2,-.8,.8,1.2,.9,1.6)}
 const GALLERY='stack';
+lettering(namesN,'pop',74,130);
+const TEXT='pop';

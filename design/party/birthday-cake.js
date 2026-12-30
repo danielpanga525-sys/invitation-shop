@@ -54,6 +54,8 @@ function pose(){const c=clock,lit=i=>ss((f-6-i*4.6)/7),all=CA.reduce((a,_,i)=>a+
  R.toneMappingExposure=mix(mix(.62,1.12,all),1.05,ss(near));cand.intensity=9*all*fl;big.lit(.36*all*fl);waxM.emissiveIntensity=.30*all;key.intensity=mix(.75,1.55,all);key.color.set('#8d9bd0').lerp(tmpC.set('#ffdcb8'),Math.max(all,ss(near)));wallM.color.setScalar(mix(.34,1,all));
  bulbs.forEach((m,j)=>m.color.set('#ffb566').multiplyScalar((.05+1.0*B)*(.75+.25*Math.sin(c*1.4+j*2.1))));
  CK.rotation.y=mix(-.5,0,ss(span(1,100)))+.05*Math.sin(c*.35);if(NUMB)NUMB.rotation.y=-CK.rotation.y*.8;
- const up=ss(span(4,86));SET.position.y=.72*(1-up);namesN.m.opacity=ss(span(66,108));nm1.visible=f>65;nm1.position.y=1.08+.06*(ss(span(66,116))-1);dust(f<60?-1:f<END?(f-60)/fps:9);
+ const up=ss(span(4,86));SET.position.y=.72*(1-up);namesN.m.opacity=ss(span(66,73));nm1.visible=f>65;nm1.position.y=1.08+.06*(ss(span(66,116))-1);dust(f<60?-1:f<END?(f-60)/fps:9);
  const{go}=shot(way,mix(1.78,2.02,up),{sun:[-3.2,3.6,5.2]});SET.visible=go<4.3;glint.intensity=0}
 const GALLERY='stack';
+lettering(namesN,'rise',66,126);
+const TEXT='rise';

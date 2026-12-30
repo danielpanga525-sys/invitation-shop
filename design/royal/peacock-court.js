@@ -69,3 +69,5 @@ function pose(){const c=clock,n=ss(near);plumes.forEach(p=>{const w=.012*Math.si
  const g=f<2?(c%4.2)/1.6:((c+2)%6)/2;f<2?sweep(g,-.8,.8,-.2,.7,1.6):sweep(n>.4?2:g,-.8,.8,NY,.3,1.6);
  cam.position.set(live*(sx*.55+.24*Math.sin(c*.45)),live*(-sy*.3+.10*Math.sin(c*.37+1))-go,W/.30);cam.lookAt(0,-go,-.2*(1-n));tapHint()}
 const GALLERY='peek';
+lettering(enamel,'write',56,116);
+const TEXT='write';

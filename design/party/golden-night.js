@@ -47,8 +47,10 @@ function pose(){const c=clock,on=ss(span(3,18)),up=ss(span(8,58)),by=mix(.18,1.5
  dotM.color.set('#ffd596').multiplyScalar(.03+.62*on);DOT.L.forEach((d,i)=>{const a=((d.a+c*.22)%(2*PI)+2*PI)%(2*PI)-PI,z=Math.cos(a);if(Math.abs(a)>1.25){DOT.o.setMatrixAt(i,at4(wd.set(0,0,0),0));return}const x=Math.tan(a)*1.75,y=by+Math.tan(d.e*.62)*1.75;DOT.o.setMatrixAt(i,at4(wd.set(x,y,-1.86),[d.s*(1+.4*x*x*.2),d.s,1]))});DOT.o.instanceMatrix.needsUpdate=true;
  TI.L.forEach((l,i)=>TI.o.setMatrixAt(i,at4(wd.set(l.x+.012*Math.sin(c*.8+l.a),l.y-l.l*.5,l.z),[l.w,l.l,l.w],new T.Quaternion().setFromEuler(new T.Euler(0,l.a+.5*Math.sin(c*.5+l.a),.010*Math.sin(c*.7+l.a))))));TI.o.instanceMatrix.needsUpdate=true;
  if(NUMB){const e=swing(span(44,86),1.2);NUMB.visible=f>44;NUMB.scale.setScalar(Math.max(.001,e));NUMB.position.set(0,mix(.2,.62,ss(span(44,80)))+.05*up+.012*Math.sin(c*.9),.0);NUMB.rotation.set(.04*Math.sin(c*.7),.20*Math.sin(c*.5)+(1-ss(span(44,90)))*1.6,0)}
- namesN.m.opacity=ss(span(80,118));nm1.visible=f>79;nm1.position.y=-.38-.06*(1-ss(span(80,122)));
+ namesN.m.opacity=ss(span(80,87));nm1.visible=f>79;nm1.position.y=-.38-.06*(1-ss(span(80,122)));
  const gi=ss(span(86,116)),hit=span(112,140),wob=hit>0?.05*Math.sin(hit*16)*Math.exp(-hit*4):0;[[FA,-1],[FB,1]].forEach(([g,s])=>{g.visible=gi>0;g.position.set(s*mix(1.3,.185,gi),-1.62,.30);g.scale.setScalar(.82);g.rotation.z=s*(mix(-.1,.17,gi)-wob);g.fizz(c)});clink.position.set(0,-.95,.5);clink.lit(1.5*Math.sin(cl((f-113)/16)*PI));
  burst(f<58?0:f<END?(f-58)/fps:Math.min(9,(END-58)/fps+(c-ec)));if(f<END)ec=c;
  const{go}=shot(way,mix(1.86,2.02,up),{sun:[-3.0,3.4,5.0]});SET.visible=go<4.3;glint.intensity=0}
 const GALLERY='wide';
+lettering(namesN,'flip',80,138);
+const TEXT='flip';

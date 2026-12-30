@@ -64,3 +64,5 @@ function pose(){const c=clock,r=cl((f-10)/96),up=ss(r),e=1-Math.pow(1-r,2.2),bur
  for(const[i,s]of[[0,-1],[1,1]]){cA.set(bx+s*.12*S1,by-2.0*S1,HB.position.z+.08);cB.set(bx*.8+s*.66*ap,top,.18);cords.set(i,cA,cB)}cords.o.visible=ap>.02;
  const{go}=shot(way,mix(1.80,2.02,ss(span(4,90))),{sun:[-3.2,3.6,5.0]});SET.visible=go<4.3;glint.intensity=0}
 const GALLERY='peek';
+lettering(namesN,'pop',112,150);
+const TEXT='pop';

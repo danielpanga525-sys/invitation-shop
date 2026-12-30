@@ -88,3 +88,5 @@ function pose(){const c=clock,n=ss(near),k=ss(span(1,10)),o=ss(span(8,66)),B=ss(
  follow(-go,[-2.6,3.6,6]);const g=f<2?(c%4.4)/1.6:((c+2)%6)/2;f<2?sweep(g,-.9,.9,.1,.75,1.5):sweep(n>.4?2:g,-.9,.9,.7,.25,1.5);
  cam.position.set(live*(sx*.75+.40*Math.sin(c*.42)),live*(-sy*.35+.14*Math.sin(c*.37+1))-go+up,W/.30);cam.lookAt(0,-go+up,-1.1*B*(1-n));tapHint()}
 const GALLERY='stack';
+lettering(plateN,'write',60,112);
+const TEXT='write';
