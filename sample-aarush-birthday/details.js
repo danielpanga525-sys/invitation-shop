@@ -92,5 +92,10 @@ const CLIENT={
     "ఆర్బిట్ బాంక్వెట్ హాల్"
    ]
   ]
+ },
+ "pick": {
+  "design": "little-space",
+  "for": "birthday",
+  "open": true
  }
 };

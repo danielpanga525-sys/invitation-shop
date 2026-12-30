@@ -92,5 +92,10 @@ const CLIENT={
     "మేరీగోల్డ్ బాంక్వెట్ హాల్"
    ]
   ]
+ },
+ "pick": {
+  "design": "balloon-arch",
+  "for": "birthday",
+  "open": true
  }
 };

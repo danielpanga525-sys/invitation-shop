@@ -116,5 +116,10 @@ const CLIENT={
     "అమెథిస్ట్ కన్వెన్షన్"
    ]
   ]
+ },
+ "pick": {
+  "design": "jewel-box",
+  "for": "wedding",
+  "open": true
  }
 };

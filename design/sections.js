@@ -1,15 +1,18 @@
 /* everything below the names: date coins, photos, countdown, events, map, WhatsApp reply */
 {
 const walk=$('walk'),coins=[...document.querySelectorAll('.coin')],reel=$('reel'),smooth=calm?'auto':'smooth';let lastY=0;
+/* on the shop's samples only: a button that goes back to the shop with this design chosen */
+const pickB=CLIENT.pick&&(CLIENT.pick.open||/^(localhost|127\.0\.0\.1)$/.test(location.hostname))?document.createElement('a'):null;if(pickB){pickB.id='pickme';pickB.href=`../?design=${CLIENT.pick.design}&for=${CLIENT.pick.for}`;stage.append(pickB)}
+
 /* scrolling the first screen moves the 3D view up to the silk */
 walk.addEventListener('scroll',()=>{nearTo=Math.min(1,Math.max(0,walk.scrollTop/(walk.clientHeight*.92)));
  /* the language button steps aside while reading down and returns on scrolling up */
- const y=walk.scrollTop;if(Math.abs(y-lastY)>6){$('lang').classList.toggle('away',y>lastY&&y>walk.clientHeight*.4);lastY=y}},{passive:true});
+ const y=walk.scrollTop;if(Math.abs(y-lastY)>6){for(const b of[$('lang'),pickB])if(b)b.classList.toggle('away',y>lastY&&y>walk.clientHeight*.4);lastY=y}},{passive:true});
 $('next').onclick=()=>$('date').scrollIntoView({behavior:smooth});
 
 /* language */
 function speak(){const w=EVENT[lang];document.documentElement.lang=lang;document.querySelectorAll('[data-k]').forEach(e=>e.textContent=w[e.dataset.k]);
- $('couple').textContent=w.names.join(' ');const b=$('lang');b.textContent=w.other;b.lang=lang=='en'?'te':'en';b.setAttribute('aria-label',w.otherLabel);
+ $('couple').textContent=w.names.join(' ');if(pickB)pickB.textContent=lang=='te'?'ఈ డిజైన్ కావాలి':'Choose this design';const b=$('lang');b.textContent=w.other;b.lang=lang=='en'?'te':'en';b.setAttribute('aria-label',w.otherLabel);
  for(const k of['prev','fwd','less','more'])$(k).setAttribute('aria-label',w[k]);reel.setAttribute('aria-label',w.photoTitle);
  document.querySelectorAll('#clock span').forEach((e,i)=>e.textContent=w.units[i]);reel.querySelectorAll('img').forEach((e,i)=>e.alt=EVENT.photos[i][lang=='en'?1:2]);
  $('list').replaceChildren(...w.events.map(([t,...rest])=>{const li=document.createElement('li'),h=document.createElement('h3');h.textContent=t;li.append(h,...rest.map(r=>{const p=document.createElement('p');p.textContent=r;return p}));return li}));

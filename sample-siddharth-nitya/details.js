@@ -116,5 +116,10 @@ const CLIENT={
     "మయూర గార్డెన్స్"
    ]
   ]
+ },
+ "pick": {
+  "design": "peacock-court",
+  "for": "wedding",
+  "open": true
  }
 };

@@ -92,5 +92,10 @@ const CLIENT={
     "రీజెన్సీ బాల్‌రూమ్"
    ]
   ]
+ },
+ "pick": {
+  "design": "golden-night",
+  "for": "birthday",
+  "open": true
  }
 };

@@ -116,5 +116,10 @@ const CLIENT={
     "అమెథిస్ట్ కన్వెన్షన్"
    ]
   ]
+ },
+ "pick": {
+  "design": "candlelit-palace",
+  "for": "wedding",
+  "open": true
  }
 };

@@ -111,5 +111,10 @@ const CLIENT={
     "హెరిటేజ్ హాల్"
    ]
   ]
+ },
+ "pick": {
+  "design": "royal-book",
+  "for": "wedding",
+  "open": true
  }
 };

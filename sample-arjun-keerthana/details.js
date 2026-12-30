@@ -116,5 +116,10 @@ const CLIENT={
     "లోటస్ గార్డెన్ హాల్"
    ]
   ]
+ },
+ "pick": {
+  "design": "temple-doors",
+  "for": "wedding",
+  "open": true
  }
 };

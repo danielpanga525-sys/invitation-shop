@@ -116,5 +116,10 @@ const CLIENT={
     "రోజ్ గార్డెన్ హాల్"
    ]
   ]
+ },
+ "pick": {
+  "design": "rose-fold",
+  "for": "wedding",
+  "open": true
  }
 };

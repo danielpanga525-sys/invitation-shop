@@ -92,5 +92,10 @@ const CLIENT={
     "గ్రీన్ మెడో లాన్స్"
    ]
   ]
+ },
+ "pick": {
+  "design": "sky-balloon",
+  "for": "birthday",
+  "open": true
  }
 };

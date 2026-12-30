@@ -116,5 +116,10 @@ const CLIENT={
     "లేక్‌వ్యూ ప్యాలెస్"
    ]
   ]
+ },
+ "pick": {
+  "design": "black-white",
+  "for": "wedding",
+  "open": true
  }
 };

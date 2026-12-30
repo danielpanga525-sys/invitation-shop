@@ -104,5 +104,10 @@ const CLIENT={
     "మా కొత్త ఇల్లు"
    ]
   ]
+ },
+ "pick": {
+  "design": "home-at-dusk",
+  "for": "housewarming",
+  "open": true
  }
 };

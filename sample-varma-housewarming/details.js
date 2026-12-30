@@ -104,5 +104,10 @@ const CLIENT={
     "మా కొత్త ఇంట్లో"
    ]
   ]
+ },
+ "pick": {
+  "design": "temple-doors",
+  "for": "housewarming",
+  "open": true
  }
 };

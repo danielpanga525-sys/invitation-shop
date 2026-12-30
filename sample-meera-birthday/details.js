@@ -92,5 +92,10 @@ const CLIENT={
     "ది కోర్ట్‌యార్డ్"
    ]
   ]
+ },
+ "pick": {
+  "design": "birthday-cake",
+  "for": "birthday",
+  "open": true
  }
 };

@@ -92,5 +92,10 @@ const CLIENT={
     "మాగ్నోలియా హాల్"
    ]
   ]
+ },
+ "pick": {
+  "design": "gift-box",
+  "for": "birthday",
+  "open": true
  }
 };

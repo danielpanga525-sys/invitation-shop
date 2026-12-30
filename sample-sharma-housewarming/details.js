@@ -104,5 +104,10 @@ const CLIENT={
     "మా కొత్త ఇల్లు"
    ]
   ]
+ },
+ "pick": {
+  "design": "flower-rangoli",
+  "for": "housewarming",
+  "open": true
  }
 };
