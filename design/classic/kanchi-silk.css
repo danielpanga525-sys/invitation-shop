@@ -1,0 +1,3 @@
+body{--bg:#f3e4c9;--ink:#5a1735;--head:#8f1148;--line:#c99a48;--btn:#8f1148;--btnink:#fff0d8;--card:#fff8ea;--cardink:#8f1148;--field:#fffdf6;--fieldink:#4a1530;--chip:#fff6e6;--chipink:#7c0f42;--round:4px;color-scheme:light;font:400 18px/1.55 "Alegreya Sans",system-ui,sans-serif;--script:"Yeseva One",Georgia,serif}
+:lang(te) body{font-family:"Noto Sans Telugu","Kohinoor Telugu",sans-serif;font-size:16px;--script:"Ramaraja","Noto Serif Telugu",serif}
+h2{font-weight:400;font-size:clamp(32px,min(5.4vh,9.2vw),46px);line-height:1.15}:lang(te) h2{font-size:clamp(34px,min(5.8vh,10vw),48px);line-height:1.2}h3,#list h3{font-weight:400;font-size:23px}#lang{font-family:"Noto Sans Telugu","Alegreya Sans",sans-serif}
