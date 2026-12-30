@@ -19,7 +19,7 @@ main>section{padding-block:64px}
 /* opening screen: it wears the colour of the invitation being shown */
 .top{--on:var(--ink);background:var(--wall);color:var(--on);transition:background-color .9s,color .5s;overflow:hidden}.top[data-dark]{--on:#fff}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
-.brand{font-size:23px;line-height:1.2;text-decoration:none}.brand span{margin-left:.5em}
+.brand{font-size:clamp(18px,5.3vw,23px);line-height:1.2;text-decoration:none;white-space:nowrap}.brand span{margin-left:.5em}
 nav{display:flex}nav a{padding:12px 9px;font-size:16px;font-weight:500;text-decoration:none}nav a:last-child{margin-right:-9px}nav a:hover{text-decoration:underline;text-underline-offset:6px}
 nav a:nth-child(2){display:none}
 .hero{display:grid;gap:26px;padding-block:14px 40px}
@@ -80,9 +80,9 @@ html.still{overflow:hidden}
 #ask{display:grid;padding:20px 22px max(22px,env(safe-area-inset-bottom))}
 .ptop{display:flex;gap:14px;align-items:flex-start;margin-bottom:6px}.ptop>div{flex:1}.ptop img{width:54px;border-radius:9px;flex:none}.ptop img[hidden]{display:none}.ptop h2{font-size:27px}.ptop p{margin-top:4px;font-size:16px;line-height:1.4;color:var(--soft)}
 #shut{flex:none;width:44px;height:44px;margin:-6px -10px 0 0;border:0;background:none;font-size:30px;line-height:1}
-#ask>label,legend{margin-top:16px;padding:0;font-weight:600}#ask :is(select,input[type=date]){width:100%;min-height:50px;margin-top:6px;padding:10px 12px;border:1px solid #8f8594;border-radius:6px;background:#fff;color:var(--ink);font:inherit;font-size:17px}
-.hint{margin-top:6px;font-size:15px;line-height:1.4;color:var(--soft)}fieldset{margin:18px 0 0;padding:0;border:0}legend{margin:0!important}.ordering article .open{display:grid;justify-content:start}
-#fP{display:grid;gap:8px;margin-top:6px}#fP label{display:flex;align-items:center;gap:12px;min-height:50px;padding:10px 14px;border:1px solid #b9b0bd;border-radius:6px;cursor:pointer}#fP label[hidden]{display:none}#fP label:has(:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}#fP input{width:20px;height:20px;margin:0;accent-color:var(--ink);flex:none}#fP b{margin-left:auto;font-weight:600;white-space:nowrap}
+#ask>label{margin-top:16px;padding:0;font-weight:600}#ask :is(select,input[type=date]){width:100%;min-height:50px;margin-top:6px;padding:10px 12px;border:1px solid #8f8594;border-radius:6px;background:#fff;color:var(--ink);font:inherit;font-size:17px}
+.hint{margin-top:6px;font-size:15px;line-height:1.4;color:var(--soft)}.ordering article .open{display:grid;justify-content:start}
+#plan{margin-top:18px;padding:12px 14px;border-radius:6px;background:var(--mist);font-weight:600}#plan[hidden]{display:none}
 #ask .btn{width:100%;margin-top:20px;border:0;cursor:pointer}#ask .btn+.hint{text-align:center}
 @media(min-width:640px){#pick{width:500px;margin:auto;border-radius:16px}#ask{padding:28px 30px 26px}}
 @media(prefers-reduced-motion:reduce){#pick[open]{animation:none}}
