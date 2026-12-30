@@ -3,4 +3,4 @@ body{--bg:#2a0e27;--ink:#f3e2da;--head:#e9bf7d;--line:#b98a48;--btn:#e2b873;--bt
 #clock div,input:not([type=radio]),textarea,.pick label{border-radius:10px}
 #lang{font-family:"Tiro Telugu","Bodoni Moda",serif}
 /* a pearl border between two gold lines */
-#reel img{border-radius:30px;padding:15px;border:3px solid #c9964a;background:radial-gradient(circle closest-side,#fffaf6 0 30%,#ead8d2 58%,#b08f92 80%,#421a3c 92%) 50%/13px 13px round,#421a3c;box-shadow:inset 0 0 0 13px #0000,0 0 0 2px #6d3f16,0 20px 38px #0009}
+body{--corner:6px}

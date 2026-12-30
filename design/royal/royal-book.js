@@ -81,3 +81,4 @@ function pose(){const c=clock,n=ss(near),k=ss(span(2,14)),o=ss(span(12,66)),A=o*
  const W=mix(mix(2.28,2.5,Math.sin(B*PI)*.6),2.06,ss(span(60,128))),{H,go}=travel(W),live=(1-n)*(.4+.6*ss(span(80,130)));way.at(-go,H);if(f<100&&go<.01)way.G.visible=false;follow(-go,[-3.0,3.6,6]);const on=go<5;cloth.receiveShadow=go<1.4;for(const q of[book,wall,bok])q.visible=on;wall.visible=bok.visible=on&&B>.02;seam.visible=go>.05&&go<6.4;
  const g=f<2?(c%4.2)/1.6:((c+2)%6)/2;f<2?sweep(g,-.8,.8,.1,.7,1.3):sweep(n>.4?2:g,-.7,.7,.35,.2,1.2);
  cam.position.set(live*(sx*.75+.42*Math.sin(c*.42)),live*(-sy*.30+.14*Math.sin(c*.37+1))-go+.10*B*(1-n),W/.30);cam.lookAt(0,-go+.10*B*(1-n),-.9*B*(1-n));tapHint()}
+const GALLERY='book';

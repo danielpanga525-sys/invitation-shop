@@ -12,11 +12,8 @@ footer p{color:var(--head,var(--ink))}footer .btn{background:none;color:var(--in
 #lang,#tap{background:var(--chip);color:var(--chipink);border-radius:var(--round,4px)}#tap{letter-spacing:.01em}
 #wait{background:var(--bg);color:var(--ink)}
 #bloom{width:calc(100% + 92px);margin:0 -46px}
-
 .read #walk{-webkit-mask-image:linear-gradient(transparent 1%,#000 7%,#000 92%,transparent 98%);mask-image:linear-gradient(transparent 1%,#000 7%,#000 92%,transparent 98%)}
 #date{margin-top:0;padding-top:10vh}
-
 /* photos: every design has its own frame, drawn in the picture's border and padding */
-#reel{padding:18px 11% 60px;margin-bottom:-30px}#turn{position:relative}#reel figure{padding:0 5px}
-#reel img{box-sizing:border-box;border-image:none;border:3px solid var(--line);box-shadow:0 0 0 1px #0000001f,0 18px 34px #00000059}
+#turn{position:relative}
 #turn .btn{border-radius:50%}

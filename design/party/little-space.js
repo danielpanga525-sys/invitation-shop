@@ -62,3 +62,4 @@ function pose(){const c=clock,ig=ss(span(3,12)),l=Math.pow(cl((f-18)/40),2.1),re
  if(NUMB){const e=swing(span(66,104),1.1);NUMB.visible=f>66;NUMB.scale.setScalar(Math.max(.001,e));NUMB.position.set(0,.98+.02*Math.sin(c*.9),-.05);NUMB.rotation.set(.05*Math.sin(c*.7),.30*Math.sin(c*.5)+(1-e)*2,0)}
  namesN.m.opacity=ss(span(92,132));nm1.visible=f>91;nm1.position.y=-.10-.05*(1-ss(span(92,136)));
  const{go}=shot(way,mix(1.84,2.02,ss(span(10,90))),{sun:[-3.4,3.0,4.2]});SET.visible=go<4.3;glint.intensity=0}
+const GALLERY='peek';

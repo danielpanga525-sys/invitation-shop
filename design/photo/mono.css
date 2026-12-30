@@ -19,8 +19,8 @@ h3,#list h3{font-weight:400;font-size:23px}:lang(te) h3,:lang(te) #list h3{font-
 .finder{transition:inset 1.7s .3s cubic-bezier(.4,0,.2,1),opacity .5s!important}.sharp .finder{inset:44% 19% 23%}.shot .finder{opacity:0!important;transition:opacity .5s .5s!important}
 .flash{position:absolute!important;inset:0;background:#fff;opacity:0!important;translate:none!important;pointer-events:none;transition:none!important}.shot .flash{animation:flash .7s}@keyframes flash{12%{opacity:.92}}
 @keyframes none{}#when{font-size:18px;margin-top:auto}:lang(te) #when{font-size:16px}#date .btn{background:#fff;color:#111}.sharp [data-k=dateHow]{opacity:0!important}
-/* photographs edge to edge; a touch brings the colours back */
-#moments{--page:#0d0d0d;padding-inline:0;color:#cfcfcc}#moments h2{color:#fff}#reel{padding:10px 9% 6px;perspective:none}#reel figure{padding:0 5px;cursor:pointer}#reel img{transform:none!important;aspect-ratio:4/5.2;max-width:calc(58vh*.77);filter:grayscale(1) contrast(1.05);transition:filter 1.1s}.colour img{filter:none!important}#turn .btn{background:#fff;color:#111}.hint{font-size:15px}
+/* photographs edge to edge, in colour, on a light page */
+#moments{--page:#f4f3f0;--ground:#0000;--head:#111;color:#333}#turn .btn{background:#fff;color:#111}
 #count{--page:linear-gradient(#0d0d0d,#0d0d0db0 30%,#0d0d0dd0 60%,#0d0d0d),var(--last) 50%/cover;color:#e6e6e3;--soft:#a5a5a2;--head:#fff}#count{background-blend-mode:normal}#clock span{color:#c4c4c1}
 @supports(backdrop-filter:grayscale(1)){#count::after{content:"";position:absolute;inset:0;backdrop-filter:grayscale(1);z-index:0}#count>*{z-index:1}}
 #events{--page:linear-gradient(#0d0d0d 11%,#8e8e8b 19%,#ececea 27%)}#events h2{color:#fff}#events{padding-top:7vh}

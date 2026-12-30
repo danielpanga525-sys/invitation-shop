@@ -83,3 +83,4 @@ function pose(){const c=clock,W0=i=>ss((f-8-i*7)/6),all=ss(span(8,66)),fairy=ss(
  H.scale.setScalar(mix(1.16,1.02,up));SET.position.y=.72*(1-up);H.rotation.y=mix(-.62,-.42,up)+.05*Math.sin(c*.3);
  namesN.m.opacity=ss(span(80,120));nm1.visible=f>79;nm1.position.y=1.02-.06*(1-ss(span(80,124)));
  const{go}=shot(way,mix(1.86,2.02,up),{sun:[-3.4,4.0,4.4]});SET.visible=go<4.3;glint.intensity=0}
+const GALLERY='wide';

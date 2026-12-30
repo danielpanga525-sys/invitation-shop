@@ -87,3 +87,4 @@ function pose(){const c=clock,n=ss(near),k=ss(span(1,10)),o=ss(span(8,66)),B=ss(
  const W=mix(mix(2.34,Math.max(2.16,4.6*cam.aspect),ss(span(30,100))),2.16,ss(roll/(stage.clientHeight||800))),{H,go}=travel(W),live=(1-n)*(.35+.65*ss(span(60,110))),up=.16*B*(1-n);way.at(-go,H);seam.visible=go<6.6;casket.visible=go<5;wall.visible=go<5&&B>.02;table.receiveShadow=go<1.4;
  follow(-go,[-2.6,3.6,6]);const g=f<2?(c%4.4)/1.6:((c+2)%6)/2;f<2?sweep(g,-.9,.9,.1,.75,1.5):sweep(n>.4?2:g,-.9,.9,.7,.25,1.5);
  cam.position.set(live*(sx*.75+.40*Math.sin(c*.42)),live*(-sy*.35+.14*Math.sin(c*.37+1))-go+up,W/.30);cam.lookAt(0,-go+up,-1.1*B*(1-n));tapHint()}
+const GALLERY='stack';

@@ -4,4 +4,3 @@ body{--bg:#070d24;--ink:#e6eaf8;--head:#f0d08c;--line:#8f8a86;--btn:#efd08e;--bt
 #clock div,input:not([type=radio]),textarea,.pick label{border-radius:12px}
 #lang{font-family:"Noto Serif Telugu",Spectral,serif}
 /* a moonlit arch */
-#reel img{border-radius:999px 999px 26px 26px;padding:9px;border:1.5px solid #f0d08c;background:#0d1738;box-shadow:0 0 34px #8fa4ff55,0 20px 38px #0009}

@@ -55,3 +55,4 @@ function pose(){const c=clock,up=ss(span(4,66)),n=ss(near),lit=i=>ss((f-82-i*4)/
  KT.rotation.set(.88+.02*Math.sin(c*.5),.06*Math.sin(c*.4),0,'XYZ');SET.position.y=-1.28*(1-up);
  namesN.m.opacity=ss(span(94,130));nm1.visible=f>93;
  const{go}=shot(way,mix(1.72,2.02,up),{sun:[-2.6,3.4,5.2],live:.8});SET.visible=go<4.3;SET.scale.setScalar(1);sweep(f<2?(c%5)/1.8:9,-.6,.6,.30,.8,1.2)}
+const GALLERY='peek';

@@ -2,4 +2,3 @@ body{--bg:#17101a;--ink:#f3e6cd;--head:#f2c169;--line:#a87c3a;--btn:#f2c169;--bt
 :lang(te) body{font-family:"Noto Sans Telugu","Kohinoor Telugu",sans-serif;font-weight:400;font-size:16px;--script:"Noto Serif Telugu","Kohinoor Telugu",serif}
 h2{font-size:clamp(30px,min(5vh,8.6vw),44px)}:lang(te) h2{font-size:clamp(27px,min(4.8vh,8.2vw),40px);line-height:1.35}#lang{font-family:"Noto Sans Telugu","Josefin Sans",sans-serif}.btn{font-weight:400}
 /* cut corners, like an old theatre frame */
-#reel img{border-radius:0;padding:10px;border:2px solid #e0aa4e;outline:1px solid #a87c3a;outline-offset:5px;background:#251a28;box-shadow:0 22px 40px #000a}

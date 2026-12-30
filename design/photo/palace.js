@@ -28,3 +28,4 @@ const dateBox=(host,done)=>{const sec=$('date'),dark=el('div','room dark'),lit=e
 wax();document.fonts.load('30px Forum','K&').then(()=>document.fonts.load('30px "Imperial Script"','&')).then(wax).catch(()=>{});
 for(const[i,c]of[['moments','l'],['moments','r'],['place','l'],['place','r']])if(c){const s=el('div','leaf '+c);$(i).prepend(s)}
 {const a=el('div','arch');a.setAttribute('aria-hidden','true');$('place').querySelector('h2').before(a)}
+const GALLERY='wide';

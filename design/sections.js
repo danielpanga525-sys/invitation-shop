@@ -59,3 +59,4 @@ $('again').onclick=e=>{walk.scrollTop=0;pages.forEach(s=>s.classList.remove('in'
 const pages=[...walk.querySelectorAll('section:not(#names)')];if(!calm){stage.classList.add('mo');pages.forEach(s=>[...s.children].forEach((e,i)=>e.style.setProperty('--i',i)));const see=new IntersectionObserver(q=>q.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{root:walk,rootMargin:'0px 0px -16% 0px',threshold:.02});pages.forEach(s=>see.observe(s))}
 speak();
 }
+if(typeof gallery=='function')gallery();   /* designs with the bigger photo page */

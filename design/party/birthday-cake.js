@@ -56,4 +56,4 @@ function pose(){const c=clock,lit=i=>ss((f-6-i*4.6)/7),all=CA.reduce((a,_,i)=>a+
  CK.rotation.y=mix(-.5,0,ss(span(1,100)))+.05*Math.sin(c*.35);if(NUMB)NUMB.rotation.y=-CK.rotation.y*.8;
  const up=ss(span(4,86));SET.position.y=.72*(1-up);namesN.m.opacity=ss(span(66,108));nm1.visible=f>65;nm1.position.y=1.08+.06*(ss(span(66,116))-1);dust(f<60?-1:f<END?(f-60)/fps:9);
  const{go}=shot(way,mix(1.78,2.02,up),{sun:[-3.2,3.6,5.2]});SET.visible=go<4.3;glint.intensity=0}
-
+const GALLERY='stack';

@@ -1,0 +1,36 @@
+/* a plain ground behind the photos, so no flowers, lamps or beads of the design stand beside anybody */
+#moments:is(.g-wide,.g-peek,.g-stack,.g-book){padding-inline:0;overflow:hidden}
+#moments[class*=g-]::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0000,var(--ground,var(--bg,#74121f)) 9%,var(--ground,var(--bg,#74121f)) 91%,#0000)}
+#turn{align-items:center}#num{min-width:64px;text-align:center;font-variant-numeric:tabular-nums;color:var(--head,inherit)}
+/* full-screen view, shared */
+#full{position:absolute;inset:0;z-index:60;background:var(--view,var(--bg,#4b0813));animation:fullin .3s ease-out}#full[hidden]{display:none}@keyframes fullin{from{opacity:0;scale:.96}}
+#full div{height:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;display:flex}#full div::-webkit-scrollbar{display:none}#full img{height:100%;width:auto;max-width:none;flex:none;margin:auto}
+#full button{position:absolute;right:16px;top:max(16px,env(safe-area-inset-top));width:48px;height:48px;border:0;border-radius:50%;background:#fffaf2;color:#3c1833;font:400 30px/44px Georgia,serif;padding:0;cursor:pointer;box-shadow:0 4px 14px #0004}
+@media(prefers-reduced-motion:reduce){#full{animation:none}}
+#moments :is(#reel,#set button,#full button):focus-visible{outline:3px solid var(--head,#ffdf9c);outline-offset:3px}
+
+/* edge to edge, with the whole set underneath */
+#moments.g-wide{padding-inline:0;padding-bottom:7vh}#moments.g-wide .leaf{display:none}
+.g-wide #reel{padding:0;margin:4px 0 0;perspective:none}.g-wide #reel figure{padding:0;overflow:hidden;cursor:pointer}
+.g-wide #reel img{width:100%;max-width:none;aspect-ratio:4/5;max-height:68vh;padding:0;background:none;object-fit:cover;object-position:50% 25%;border:0;border-radius:0;box-shadow:none;transform:none!important}
+#set{display:flex;gap:6px;width:100%;padding:0 6px 6px;margin-top:-8px;box-sizing:border-box;overflow-x:auto;scrollbar-width:none}#set button{flex:1 0 74px;max-width:33.4%;padding:0;border:0;background:none;cursor:pointer;position:relative}#set img{display:block;width:100%;height:clamp(84px,14vh,128px);object-fit:cover;object-position:50% 22%}
+#set button::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;background:var(--head,#ffdf9c);scale:0 1;transition:scale .4s}#set button[aria-current=true]::after{scale:1}
+
+/* big cards, the next photo showing at the side */
+.g-peek #reel{padding:0 7%;margin:4px 0 10px;gap:0;perspective:none;box-sizing:border-box}.g-peek #reel figure{flex:0 0 100%;padding:0;cursor:pointer}
+.g-peek #reel img{width:98%;max-width:calc(68vh*.8);aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;padding:0;border:0;outline:0;background:none;border-radius:var(--corner,20px);box-shadow:0 14px 26px -10px #0005;transform:none!important}
+
+/* a loose pile of prints */
+.g-stack #reel{display:block;overflow:visible;box-sizing:border-box;position:relative;width:86%;max-width:calc(66vh*.8);aspect-ratio:4/5;padding:0;margin:12px auto 26px;perspective:none;touch-action:pan-y;cursor:pointer}
+.g-stack #reel figure{position:absolute;inset:0;padding:0;display:block;transition:transform .42s cubic-bezier(.3,.7,.3,1)}
+.g-stack #reel img{width:100%;height:100%;max-width:none;aspect-ratio:auto;object-fit:cover;object-position:50% 25%;box-sizing:border-box;padding:0;border:6px solid #fffdf8;outline:0;background:none;border-radius:var(--corner,4px);box-shadow:0 8px 20px #0000003d;transform:none!important;pointer-events:none}
+.g-stack #reel.held figure{transition:none!important}
+@media(prefers-reduced-motion:reduce){.g-stack #reel figure{transition:none}}
+
+/* a photo book: the photo fills the page, the page turns on its spine */
+.g-book #reel{display:block;overflow:visible;box-sizing:border-box;position:relative;width:calc(100% - 26px);max-width:calc(66vh*.76);aspect-ratio:4/5.42;padding:0;margin:6px auto 20px;perspective:2400px;perspective-origin:50% 50%;touch-action:pan-y;cursor:pointer;border-radius:2px 5px 5px 2px;background:#fffaf0;box-shadow:3px 2px 0 #efe0c2,4px 3px 0 #cdb78f,7px 5px 0 #f6ead2,8px 6px 0 #cdb78f,12px 9px 0 var(--head),0 24px 34px -8px #4a1a2270}
+.g-book #reel figure{position:absolute;inset:0;padding:0;display:block;transform-origin:0 50%;transform-style:preserve-3d;background:none}
+.g-book #reel img{position:absolute;inset:0;width:100%;height:100%;max-width:none;aspect-ratio:auto;object-fit:cover;object-position:50% 25%;padding:0;border:0;border-radius:0 4px 4px 0;background:#fffaf0;box-shadow:none;transform:none!important;backface-visibility:hidden;-webkit-backface-visibility:hidden;pointer-events:none}
+.g-book figure::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#2a0c1266,#2a0c1220 3.5%,#fff3 7%,#fff0 13%);backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:translateZ(.2px)}
+.g-book .shade{position:absolute;inset:0;background:linear-gradient(90deg,#2a0c12,#2a0c12a0);opacity:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:translateZ(.3px)}
+.g-book .back{position:absolute;inset:0;transform:rotateY(180deg);backface-visibility:hidden;-webkit-backface-visibility:hidden;background:linear-gradient(270deg,#cdb78f,#f4e8cf 14%,#fffaf0 60%,#efe1c4);border-radius:4px 0 0 4px}

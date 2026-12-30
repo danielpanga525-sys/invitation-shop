@@ -63,3 +63,4 @@ function pose(){const c=clock,r=cl((f-10)/96),up=ss(r),e=1-Math.pow(1-r,2.2),bur
  {const P=bnG.attributes.position.array,h=Math.max(.02,un);for(let i=0;i<P.length;i+=3){const x=bnP[i],v=(BNH/2-bnP[i+1])/BNH,on=v<=h;P[i]=x;const vv=Math.min(v,h);P[i+1]=BNH/2-vv*BNH;P[i+2]=.034*Math.sin(x*2.6-c*1.5+vv*2.0)*vv*un*1.6+(on?0:-.01)}bnG.attributes.position.needsUpdate=true;bnG.computeVertexNormals();rodB.position.set(0,-h*BNH,.022+.034*Math.sin(-c*1.5+2)*.8*un);rodB.scale.set(1,mix(2.4,1,un),mix(2.4,1,un))}
  for(const[i,s]of[[0,-1],[1,1]]){cA.set(bx+s*.12*S1,by-2.0*S1,HB.position.z+.08);cB.set(bx*.8+s*.66*ap,top,.18);cords.set(i,cA,cB)}cords.o.visible=ap>.02;
  const{go}=shot(way,mix(1.80,2.02,ss(span(4,90))),{sun:[-3.2,3.6,5.0]});SET.visible=go<4.3;glint.intensity=0}
+const GALLERY='peek';

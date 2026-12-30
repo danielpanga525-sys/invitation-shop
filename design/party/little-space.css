@@ -3,4 +3,4 @@ body{--bg:#0d1438;--ink:#dfe6ff;--head:#ffd27a;--line:#6f82c9;--btn:#ffd27a;--bt
 :lang(te) h2{font-weight:500;font-size:clamp(27px,min(4.8vh,8.2vw),40px);line-height:1.35}#lang{font-family:"Noto Sans Telugu",Outfit,sans-serif}.btn{font-weight:500}
 #clock div,textarea,input:not([type=radio]),.pick label{border-radius:18px}
 /* a spaceship window */
-#reel img{border-radius:34%;padding:9px;border:3px solid #ffd27a;background:#2b3768;box-shadow:0 0 0 7px #2b3768,0 0 44px #6f82c966}
+body{--corner:30px}

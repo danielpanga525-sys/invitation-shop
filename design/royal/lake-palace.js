@@ -97,3 +97,4 @@ function pose(){const c=clock,n=ss(near),o=ss(span(4,46)),li=span(24,104);skyU.t
  cam.position.set(live*(sx*.5+.22*Math.sin(c*.35)),up0+live*(-sy*.22+.08*Math.sin(c*.3+1))-go,W/.30);cam.lookAt(0,up0-go,-.9*(1-n));
  if(on&&(rn++%2==0||f<END)){front.visible=lanI.visible=lake.visible=boat.visible=nm1.visible=way.G.visible=false;const tm=R.toneMapping,wv=way.G.visible;R.toneMapping=T.NoToneMapping;const su=R.shadowMap.autoUpdate;R.shadowMap.autoUpdate=false;R.setRenderTarget(RT);R.render(scene,rc);R.setRenderTarget(null);R.shadowMap.autoUpdate=su;R.toneMapping=tm;front.visible=lanI.visible=lake.visible=boat.visible=true;nm1.visible=f>76;way.at(-go,H)}tapHint()}
 let rise=0,rc0=0;
+const GALLERY='wide';

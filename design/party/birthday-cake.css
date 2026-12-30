@@ -3,4 +3,4 @@ body{--bg:#3c1a2a;--ink:#fbe6da;--head:#ffd591;--line:#b98a5c;--btn:#ffd591;--bt
 :lang(te) h2{font-size:clamp(28px,min(5vh,8.6vw),42px);line-height:1.35}#lang{font-family:"Noto Sans Telugu",Lato,sans-serif}
 #clock div,textarea,input:not([type=radio]),.pick label{border-radius:16px}
 /* a gold-edged oval, like a cake board */
-#reel img{border-radius:28px;padding:8px;border:2px solid #d8a65a;background:#522539;box-shadow:0 0 40px #ff9d4540,0 20px 36px #0008}
+body{--corner:12px}

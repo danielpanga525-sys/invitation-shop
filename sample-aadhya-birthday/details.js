@@ -6,7 +6,23 @@ const CLIENT={
  "replies": true,
  "sample": true,
  "number": 1,
- "photos": [],
+ "photos": [
+  [
+   "photos/1.webp",
+   "Photo 1 of Aadhya",
+   "ఆద్య ఫోటో 1"
+  ],
+  [
+   "photos/2.webp",
+   "Photo 2 of Aadhya",
+   "ఆద్య ఫోటో 2"
+  ],
+  [
+   "photos/3.webp",
+   "Photo 3 of Aadhya",
+   "ఆద్య ఫోటో 3"
+  ]
+ ],
  "en": {
   "today": "The day is here",
   "names": [

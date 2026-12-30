@@ -175,3 +175,4 @@ fire(clock);R.render(scene,cam)}
 /* ?rec : draw the same 138 pictures one by one and hand them to the local helper */
 window.record=async()=>{const t0=performance.now();let draw=0;reset();playing=true;for(let i=1;i<=END;i++){if(i>1)physics(1);pose();fire(i/fps);const a=performance.now();R.render(scene,cam);R.getContext().finish();draw+=performance.now()-a;const b=await new Promise(r=>cv.toBlob(r,'image/png'));await fetch('/save/'+String(i).padStart(4,'0'),{method:'POST',body:b})}return{draw_ms_total:draw,per:draw/END,all:performance.now()-t0}};
 window.shot=async(i,n)=>{reset();playing=true;while(f<i-.01)physics(1);pose();fire(f/fps);R.render(scene,cam);const b=await new Promise(r=>cv.toBlob(r,'image/png'));await fetch('/save/'+n,{method:'POST',body:b})};
+const GALLERY='wide';

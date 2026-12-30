@@ -149,3 +149,4 @@ G.clear();const L=[];for(const[r,n]of[[.5,60],[.36,160],[.24,400],[.14,900]])for
 
 (async()=>{await Promise.race([Promise.all([['400 80px Fraunces','Aa'],['500 40px Figtree','Aa'],['500 80px "Noto Serif Telugu"','ఆద్య'],['500 40px "Noto Sans Telugu"','ఆద్య']].map(q=>document.fonts.load(...q))),new Promise(r=>setTimeout(r,3500))]).catch(()=>{});
 const b=document.createElement('p');b.id='tap';b.setAttribute('aria-hidden','true');stage.insertBefore(b,$('walk'));plate();writeNames();pictures();document.querySelectorAll('.coin canvas').forEach(drawFoil);size();f=END;pose();R.shadowMap.needsUpdate=true;R.render(scene,cam);reset();R.render(scene,cam);ready=true;$('wait').remove();document.fonts.addEventListener('loadingdone',writeNames);writeNames();requestAnimationFrame(loop)})();   /* slow internet: letters are redrawn when the fonts arrive */
+const GALLERY='stack';

@@ -27,10 +27,11 @@ h2{font-size:clamp(36px,10.4vw,46px);line-height:1.1}:lang(te) h2{font-size:clam
 .leaf{position:absolute!important;opacity:1!important;translate:none!important;pointer-events:none;bottom:-14px;width:min(47%,190px);aspect-ratio:520/550;background:url(flowers.webp) 50%/contain no-repeat;filter:drop-shadow(0 8px 10px #4b1a3f40);transform-origin:50% 100%}.leaf.l{left:-17%}.leaf.r{right:-17%;transform:scaleX(-1)}
 .mo .leaf{scale:.6;transition:scale 1.3s .5s cubic-bezier(.2,.9,.3,1)!important}.mo .in .leaf{scale:1}
 #moments,#place{padding-bottom:max(17vh,130px)}#count{padding-bottom:9vh}footer{padding-bottom:16px}
-#moments{padding-inline:0}#reel{padding:14px 13% 8px;perspective:none}#reel figure{padding:0 6px}#reel img{aspect-ratio:3/4.2;max-width:calc(56vh*.71);border-radius:50% 50% 3px 3px/30% 30% 3px 3px;box-shadow:0 0 0 6px #fdf6ea,0 0 0 7px #b58a4c,0 24px 36px -14px #4b1a3f70}#turn{margin-top:14px}#turn .btn{border-radius:50%}
+#moments{padding-inline:0}#turn{margin-top:14px}#turn .btn{border-radius:50%}
 #events{--page:radial-gradient(ellipse 90% 50% at 50% 20%,#4d1a43,#2c0e27 70%);color:#f3dcc0}#events h2{color:#ffe6b8}
 #list{display:grid;gap:14px;max-width:340px}#list li{padding:18px 18px 18px 96px;border-radius:4px;background:linear-gradient(120deg,#fffaf0,#f3e3cc);color:#4b2742;box-shadow:0 14px 24px -12px #0009}#list li:last-child{padding-bottom:18px}#list h3{color:#5a1c4c;font-size:25px}:lang(te) #list h3{font-size:20px}#list p{font-size:16.5px;line-height:1.4}:lang(te) #list p{font-size:14.5px;line-height:1.55}
 #list li::before,#list li:nth-child(even)::before{content:attr(data-day);left:16px;top:50%;width:62px;height:62px;margin-top:-31px;display:grid;place-items:center;border-radius:50%;font-size:29px;line-height:1;color:#fdf3e4;background:radial-gradient(circle at 38% 30%,#7d2f6c,#511745 70%);box-shadow:0 0 0 3px #f8ecd9,0 0 0 4px #b58a4c}
 .arch{width:min(66vw,250px);aspect-ratio:3/3.6;border-radius:50% 50% 3px 3px/42% 42% 3px 3px;background:url(cover.webp) 60% 100%/118% auto;box-shadow:0 0 0 6px #fdf6ea,0 0 0 7px #b58a4c,0 24px 36px -14px #4b1a3f70;margin-bottom:14px}
 #place{padding-block:10vh}footer p{font:400 40px/1.05 "Imperial Script",cursive}:lang(te) footer p{font:400 20px/1.5 "Noto Serif Telugu",serif}
 @media(max-height:700px){.title{top:5.5%}}.bigday .wk{text-shadow:0 1px 10px #23091f,0 0 4px #23091f}
+body{--ground:#0000}

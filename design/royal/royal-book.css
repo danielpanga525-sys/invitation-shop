@@ -4,4 +4,3 @@ section{padding-inline:58px}#bloom{width:calc(100% + 116px);margin:0 -58px}h2{ma
 #clock{width:calc(100% + 16px)}#list li{padding-left:60px}#list li::before,#list li:nth-child(even)::before{left:-4px}#list li:not(:last-child)::after{left:20px}
 #lang{font-family:"Tiro Telugu","IM Fell Double Pica",serif}
 /* mounted on a cream album page with gold corners */
-#reel img{border-radius:3px;padding:17px;border:1px solid #bd8f45;background:conic-gradient(from 0deg at 50% 50%,#0000 0 100%),linear-gradient(135deg,#bd8f45 34px,#0000 34.6px),linear-gradient(225deg,#bd8f45 34px,#0000 34.6px),linear-gradient(45deg,#bd8f45 34px,#0000 34.6px),linear-gradient(315deg,#bd8f45 34px,#0000 34.6px),#fffaf0;box-shadow:0 2px 0 #e0cfab,0 18px 32px #4a1a2247}

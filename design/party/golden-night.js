@@ -51,3 +51,4 @@ function pose(){const c=clock,on=ss(span(3,18)),up=ss(span(8,58)),by=mix(.18,1.5
  const gi=ss(span(86,116)),hit=span(112,140),wob=hit>0?.05*Math.sin(hit*16)*Math.exp(-hit*4):0;[[FA,-1],[FB,1]].forEach(([g,s])=>{g.visible=gi>0;g.position.set(s*mix(1.3,.185,gi),-1.62,.30);g.scale.setScalar(.82);g.rotation.z=s*(mix(-.1,.17,gi)-wob);g.fizz(c)});clink.position.set(0,-.95,.5);clink.lit(1.5*Math.sin(cl((f-113)/16)*PI));
  burst(f<58?0:f<END?(f-58)/fps:Math.min(9,(END-58)/fps+(c-ec)));if(f<END)ec=c;
  const{go}=shot(way,mix(1.86,2.02,up),{sun:[-3.0,3.4,5.0]});SET.visible=go<4.3;glint.intensity=0}
+const GALLERY='wide';
