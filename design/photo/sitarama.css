@@ -1,0 +1,43 @@
+/* Sita Rama Kalyanam: crimson silk, antique gold and temple ivory */
+:root{--bg:#21060a;--ink:#4a1a18;--head:#8a1424;--soft:#93674f;--line:#b98232;--rule:#e3c795;--btn:linear-gradient(#a81d30,#7c0f20);--btnink:#fff0cf;--field:#fffaf0;--fieldink:#3d1210;--chip:#fff3dc;--chipink:#7c0f20;--round:999px;--warn:#a02c22;--day:#8a1424;--dayink:#fff0cf;--page:radial-gradient(ellipse 80% 40% at 50% 0,#fffdf6,#fff0 80%),linear-gradient(#fdf4e2,#f8e7c9)}
+body{color-scheme:light;font:500 19px/1.5 "Cormorant Garamond",Georgia,serif;--script:Cinzel,Georgia,serif}:lang(te) body{font:400 16px/1.75 "Tiro Telugu","Kohinoor Telugu",serif;--script:Ramaraja,"Tiro Telugu",serif}
+h2{font:500 clamp(27px,7.6vw,38px)/1.2 Cinzel,serif;letter-spacing:.01em}:lang(te) h2{font:400 clamp(31px,9vw,42px)/1.35 Ramaraja,serif;letter-spacing:0}
+#list h3,#place h3{font-family:Cinzel,serif;font-weight:500}:lang(te) #list h3,:lang(te) #place h3{font-family:Ramaraja,serif;font-weight:400}
+#scene{background:#21060a}
+.world{left:50%;bottom:0;height:77%;aspect-ratio:1180/1530;transform-origin:50% 45%}
+#scene .world>*{position:absolute}#scene .hall{inset:0;width:100%;height:100%}#scene .pair{left:13.56%;top:14.38%;width:73.73%;transform-origin:50% 96%}
+#scene .rays{left:50%;top:26%;width:150%;height:auto;aspect-ratio:1}
+.halo{left:6%;right:6%;top:4%;height:56%;background:radial-gradient(ellipse at 50% 45%,#ffe0a0b0,#ffb45a48 45%,#ffb45a00 70%)}
+.lamp{width:26%;aspect-ratio:1;background:radial-gradient(circle,#ffd58ab0,#ff9a3a40 35%,#0000 68%)}.lamp.a{left:-3.8%;top:50%}.lamp.b{right:-9.5%;top:50%}
+.dusk{inset:0;background:linear-gradient(#21060a 23%,#2a070dd8 30%,#2f080e00 47%),linear-gradient(0deg,#21060af0,#21060a00 17%)}
+.title{top:8.2%;color:#ffe9bd}.title .l0,.title .l4{font-size:18.5px;color:#f1d3a0}.title .l0{margin-bottom:9px!important}.title .l4{margin-top:7px!important}
+.title .l1,.title .l3{font:500 min(12.6vw,7vh,58px)/1.1 Cinzel,serif;letter-spacing:.015em}.title .l1 i,.title .l3 i{background:linear-gradient(#fff6d8 18%,#f5cf7c 52%,#c98a2f 84%);-webkit-background-clip:text;background-clip:text;color:#0000}.title .l2{font:500 italic 27px/1.1 "Cormorant Garamond",serif;color:#eec27a}
+:lang(te) .title .l1,:lang(te) .title .l3{font:400 min(14vw,7.6vh,62px)/1.2 Ramaraja,serif;letter-spacing:0}:lang(te) .title .l0,:lang(te) .title .l4{font-size:15.5px}:lang(te) .title .l2{font:400 17px/1.3 "Tiro Telugu",serif}
+.cover{inset:0;overflow:hidden;background:#4a0914}#scene .silk{inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.cover>*{position:absolute}.glow{inset:0;background:radial-gradient(ellipse 60% 40% at 50% 44%,#ffb45a80,#ff8a3a20 60%,#0000 75%),radial-gradient(ellipse 85% 75% at 50% 52%,#0000 40%,#1a0307d0)}
+.head{left:0;right:0;top:7.6%;text-align:center;color:#ffe3ad}.head .a{font-size:19px;color:#f5d6a0}.head .b{margin-top:7px!important;font:500 min(7.2vw,34px)/1.2 Cinzel,serif;color:#ffe6b4;text-shadow:0 2px 10px #2a040980}:lang(te) .head .b{font:400 min(10vw,46px)/1.25 Ramaraja,serif}:lang(te) .head .a{font-size:15.5px}
+.ask{left:50%;translate:-50% 0;bottom:4.2%;padding:7px 20px 8px;border-radius:99px;font-size:18px;white-space:nowrap;color:#5b0c18;background:linear-gradient(#fff3d2,#f0cc86);box-shadow:0 8px 20px #14020580}:lang(te) .ask{font-size:15px}
+.bow{left:50%;top:46.5%;height:60%;aspect-ratio:240/1410}.half{position:absolute;left:0;right:0;height:50%;overflow:hidden}.half.up{top:0;transform-origin:50% 100%}.half.dn{bottom:0;transform-origin:50% 0}#scene .half img{left:0;width:100%;height:200%}#scene .half.up img{top:0}#scene .half.dn img{bottom:0}
+.bow{-webkit-filter:drop-shadow(0 14px 14px #12020599)}
+.rim{inset:0}.burst{left:50%;top:44%;width:max(150vw,150vh);aspect-ratio:1;mix-blend-mode:screen;background:radial-gradient(circle,#fffdf0 0,#ffe7a4 12%,#ffb04ad0 26%,#ff7a2a50 42%,#0000 64%)}
+#next{background:linear-gradient(#fff3d2,#f0c878);color:#5b0c18}
+/* date: river before and after sunrise */
+#date{justify-content:flex-start;padding-top:9vh;color:#ffeccb;--page:#0b0d1c}#date h2{color:#ffe6b4;text-shadow:0 2px 12px #0b0d1c90}[data-k=dateHow]{text-shadow:0 1px 8px #0b0d1c}
+.dawn{position:absolute!important;inset:0;opacity:1!important;translate:none!important;overflow:hidden;background:#0b0d1c}.mo #date .dawn{transition:none}
+.view{position:absolute;bottom:0;left:50%;height:100%;min-width:100%;aspect-ratio:900/1530;translate:-46% 0}.view img{position:absolute;left:0;top:0;width:100%;height:100%}.view .l{top:33%;height:37%}.view .n{filter:brightness(.3) saturate(.75) hue-rotate(-150deg)}
+.lighted [data-k=dateHow]{opacity:0!important}
+.bigday{position:absolute;left:50%;width:min(64vw,34vh,300px);aspect-ratio:1;top:14.5%;transform:translate(-50%,calc((1 - var(--up,0))*31vh)) scale(calc(.72 + .28*var(--up,0)));display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:50%;color:#7a1020;background:radial-gradient(circle,#fffbe6 0,#ffeeb4 46%,#ffd272 78%,#ffb94e);box-shadow:0 0 40px 12px #ffd27acc,0 0 130px 60px #ff9a4a80;outline-offset:8px;opacity:calc(var(--up,0)*7)}
+.bigday p{margin:0}.bigday .d{font:500 min(23vw,12vh,106px)/.95 Cinzel,serif}.bigday .mo{font:500 min(6.4vw,30px)/1.2 Cinzel,serif}:lang(te) .bigday .mo{font:400 min(8vw,36px)/1.15 Ramaraja,serif}.bigday .wk,.bigday .yr{font-size:20px;line-height:1.2}:lang(te) .bigday .wk{font-size:15.5px}
+.bigday i{opacity:0;filter:blur(7px);transition:opacity .9s,filter 1s;transition-delay:calc(1.5s + var(--n)*55ms)}.lighted .bigday i{opacity:1;filter:none}#date:not(.lighted) .bigday{pointer-events:none}
+#date h2{transition:color 1.6s 1s,text-shadow 1.6s 1s,opacity .9s,translate .9s}#date.lighted h2{color:#7a1020;text-shadow:0 1px 10px #ffe6b4}.dawn::after{content:"";position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(#2a070d00,#2a070dc8 60%)}#when{margin-top:auto;text-shadow:0 1px 9px #1b0508,0 0 3px #1b0508}#date .btn{background:linear-gradient(#fff3d2,#f0c878);color:#5b0c18}
+/* pages of temple ivory, with lotus and lamps at the foot */
+.leaf{position:absolute!important;opacity:1!important;translate:none!important;pointer-events:none;bottom:0;width:min(56%,240px);aspect-ratio:745/330;background:url(sr-flowers.webp) 50% 100%/contain no-repeat;filter:drop-shadow(0 8px 10px #6b24104a);transform-origin:50% 100%}.leaf.l{left:-11%}.leaf.r{right:-11%;transform:scaleX(-1)}
+.mo .leaf{scale:.6;transition:scale 1.3s .5s cubic-bezier(.2,.9,.3,1)!important}.mo .in .leaf{scale:1}
+#moments,#place{padding-bottom:max(18vh,150px)!important}#moments{padding-inline:0}#count{padding-bottom:9vh}footer{padding-bottom:16px}#turn{margin-top:14px}#turn .btn{border-radius:50%}
+#events{--page:linear-gradient(#3a0610d8,#4f0a18a8 50%,#3a0610e0),url(sr-silk.webp) 50% 100%/cover;color:#ffe2b0}#events h2{color:#ffe6b4}
+#list{display:grid;gap:18px;max-width:340px}#list li{padding:24px 22px 22px 100px;border-radius:26px 4px;background:linear-gradient(135deg,#fffaf0,#f8e4bd);color:#4a1a18;box-shadow:inset 0 0 0 5px #fff6e2,inset 0 0 0 6px #c8923e,0 16px 26px -10px #12020599}#list li:last-child{padding-bottom:22px}#list h3{color:#8a1424;font-size:22px;line-height:1.2}:lang(te) #list h3{font-size:25px}#list p{font-size:17.5px;line-height:1.35}:lang(te) #list p{font-size:14.5px;line-height:1.55}
+#list li::before,#list li:nth-child(even)::before{content:attr(data-day);left:20px;top:50%;width:64px;height:64px;margin-top:-32px;display:grid;place-items:center;border-radius:50%;font:500 27px/1 Cinzel,serif;color:#7a1020;background:radial-gradient(circle,#fffbe6,#ffe29a 60%,#f0b24c);box-shadow:0 0 0 2px #fff6e2,0 0 0 3px #b98232,0 0 22px #ffb84a80}
+.arch{width:min(74vw,290px);aspect-ratio:3/3.5;border-radius:50% 50% 8px 8px/40% 40% 8px 8px;background:url(sr-river.webp) 50% 100%/cover;box-shadow:0 0 0 6px #fff7e6,0 0 0 8px #c8923e,0 24px 36px -14px #6b241070;margin-bottom:16px}
+#place{padding-block:10vh}footer p{font:500 28px/1.25 Cinzel,serif}:lang(te) footer p{font:400 32px/1.35 Ramaraja,serif}
+@media(max-height:700px){.title{top:9%}.title .l0{margin-bottom:2px!important}.title .l1,.title .l3{font-size:min(11vw,6.2vh)}:lang(te) .title .l1,:lang(te) .title .l3{font-size:min(12vw,6.8vh);line-height:1.12}.title .l2{font-size:20px;line-height:1}.title .l4{margin-top:2px!important}.head{top:9%}.bow{top:48%;height:55%}.world{height:71%}.dusk{background:linear-gradient(#21060a 29%,#2a070dd8 35%,#2f080e00 50%),linear-gradient(0deg,#21060af0,#21060a00 17%)}}
+body{--ground:#0000}
