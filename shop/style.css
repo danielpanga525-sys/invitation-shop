@@ -86,3 +86,5 @@ html.still{overflow:hidden}
 #ask .btn{width:100%;margin-top:20px;border:0;cursor:pointer}#ask .btn+.hint{text-align:center}
 @media(min-width:640px){#pick{width:500px;margin:auto;border-radius:16px}#ask{padding:28px 30px 26px}}
 @media(prefers-reduced-motion:reduce){#pick[open]{animation:none}}
+article .cost{margin-top:4px;font-size:17px;color:var(--ink)}.cost b{font-weight:600;font-size:20px}
+.launch{margin:-8px 0 14px;font-size:16px;line-height:1.4;font-weight:500}
