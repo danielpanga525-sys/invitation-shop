@@ -96,6 +96,7 @@ article .cost{margin-top:4px;font-size:17px;color:var(--ink)}.cost b{font-weight
 /* plans */
 #prices .head p{margin-top:12px;color:var(--soft);max-width:30em}
 .peek{display:flex;gap:8px;height:150px;margin-bottom:20px;overflow:hidden;border-radius:8px}.peek img{flex:1;width:0;height:100%;object-fit:cover;object-position:50% 22%;border-radius:6px}
+.packs .btn.pale+.btn{margin-top:10px}
 .own{place-items:center;justify-content:center;align-items:center;border:1.5px dashed #a79bab}.own span{font:400 24px "Gilda Display",serif;color:var(--soft)}
 .best{margin-top:4px;color:var(--soft);line-height:1.4}.packs .price{margin-top:12px}
 .every{margin-top:36px}.every ul{display:grid;gap:0 28px;margin-top:12px}.every li{padding:10px 0;border-top:1px solid var(--rule)}

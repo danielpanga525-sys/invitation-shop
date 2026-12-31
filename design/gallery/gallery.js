@@ -8,6 +8,12 @@ function gallery(){const box=$('moments'),figs=[...reel.children],n=figs.length;
  vb.onclick=shut;v.onkeydown=e=>{if(e.key=='Escape')shut();if(e.key=='Tab'){e.preventDefault();(document.activeElement==vb?vs:vb).focus()}};
  const key=go=>e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();go(cur+(e.key=='ArrowRight'?1:-1))}else if(e.key=='Enter')open(cur)};
 
+ /* an album page: every photo at once, in different sizes; the big view has arrows */
+ if(GALLERY=='album'){let at=0;const go=i=>{at=(i+n)%n;open(at)},mk=(c,t,k)=>{const b=document.createElement('button');b.className=c;b.textContent=t;b.onclick=()=>go(at+k);v.append(b);return b};
+  const a=mk('back','‹',-1),b=mk('next','›',1),name=()=>{a.setAttribute('aria-label',$('prev').getAttribute('aria-label')||'Previous');b.setAttribute('aria-label',$('fwd').getAttribute('aria-label')||'Next')};$('turn').hidden=true;reel.tabIndex=-1;
+  figs.forEach((q,i)=>{q.tabIndex=0;q.setAttribute('role','button');q.onclick=()=>{name();go(i)};q.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();e.stopPropagation();name();go(i)}}});
+  v.onkeydown=e=>{if(e.key=='Escape')shut();if(e.key=='ArrowRight')go(at+1);if(e.key=='ArrowLeft')go(at-1);if(e.key=='Tab'){e.preventDefault();const o=[vb,a,b];o[(o.indexOf(document.activeElement)+(e.shiftKey?2:1))%3].focus()}};return}
+
  if(GALLERY=='wide'){
   const set=document.createElement('div');set.id='set';const th=figs.map((q,i)=>{const b=document.createElement('button'),m=new Image;m.src=q.firstChild.src;m.alt='';b.append(m);b.onclick=()=>go(i);q.onclick=()=>open(i);set.append(b);return b});$('turn').hidden=true;if(n>1)$('turn').after(set);   /* the arrows stay in the page, unseen, because the language button names them */
   const go=i=>{i=(i+n)%n;reel.scrollTo({left:i*reel.clientWidth,behavior:calm?'auto':'smooth'})},look=()=>{const w=reel.clientWidth||1,x=reel.scrollLeft/w;cur=Math.max(0,Math.min(n-1,Math.round(x)));figs.forEach((q,i)=>q.firstChild.style.translate=calm?'':`${(x-i)*32}% 0`);th.forEach((b,i)=>{b.setAttribute('aria-current',i==cur);b.setAttribute('aria-label',figs[i].firstChild.alt)})};
